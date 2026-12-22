@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+.venv/
+
+# Real bank exports: NEVER commit (privacy lock)
+data/private_*.csv

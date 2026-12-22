@@ -1,0 +1,5629 @@
+{
+  "as_of": "2026-11-26",
+  "profile": {
+    "name": "Jordan Avery (fictional)",
+    "birth_date": "1992-05-14",
+    "risk_tolerance": "moderate",
+    "target_retirement_age": 60,
+    "annual_gross_income": 118000.0
+  },
+  "accounts": [
+    {
+      "id": "chk",
+      "name": "Everyday Checking",
+      "institution": "Maplewood Bank",
+      "type": "checking",
+      "balance": 4820.55,
+      "interest_rate": 0.0001,
+      "minimum_payment": 0.0,
+      "holdings": []
+    },
+    {
+      "id": "sav",
+      "name": "High-Yield Savings",
+      "institution": "Maplewood Bank",
+      "type": "savings",
+      "balance": 9400.0,
+      "interest_rate": 0.041,
+      "minimum_payment": 0.0,
+      "holdings": []
+    },
+    {
+      "id": "brk",
+      "name": "Taxable Brokerage",
+      "institution": "Northstar Invest",
+      "type": "brokerage",
+      "balance": 0.0,
+      "interest_rate": 0.0,
+      "minimum_payment": 0.0,
+      "holdings": [
+        {
+          "symbol": "NSTM",
+          "name": "Northstar Total US Market Index",
+          "asset_class": "us_equity",
+          "quantity": 82.0,
+          "price": 268.4,
+          "cost_basis": 17900.0,
+          "expense_ratio": 0.0003
+        },
+        {
+          "symbol": "NSIX",
+          "name": "Northstar International Index",
+          "asset_class": "intl_equity",
+          "quantity": 95.0,
+          "price": 61.25,
+          "cost_basis": 5400.0,
+          "expense_ratio": 0.0006
+        },
+        {
+          "symbol": "LMNA",
+          "name": "Lumina Robotics (employer stock)",
+          "asset_class": "single_stock",
+          "quantity": 210.0,
+          "price": 142.1,
+          "cost_basis": 14700.0,
+          "expense_ratio": 0.0
+        },
+        {
+          "symbol": "QBTC",
+          "name": "Quarry Bitcoin Trust",
+          "asset_class": "crypto",
+          "quantity": 40.0,
+          "price": 52.8,
+          "cost_basis": 1600.0,
+          "expense_ratio": 0.0025
+        },
+        {
+          "symbol": "CASH",
+          "name": "Sweep cash",
+          "asset_class": "cash",
+          "quantity": 1250.0,
+          "price": 1.0,
+          "cost_basis": 1250.0,
+          "expense_ratio": 0.0
+        }
+      ]
+    },
+    {
+      "id": "401k",
+      "name": "Lumina 401(k)",
+      "institution": "Harborline Retirement",
+      "type": "retirement",
+      "balance": 0.0,
+      "interest_rate": 0.0,
+      "minimum_payment": 0.0,
+      "holdings": [
+        {
+          "symbol": "HT2060",
+          "name": "Harborline Target 2060 Fund",
+          "asset_class": "us_equity",
+          "quantity": 1480.0,
+          "price": 31.75,
+          "cost_basis": 38000.0,
+          "expense_ratio": 0.0012
+        },
+        {
+          "symbol": "HBND",
+          "name": "Harborline Aggregate Bond",
+          "asset_class": "bonds",
+          "quantity": 620.0,
+          "price": 24.1,
+          "cost_basis": 15500.0,
+          "expense_ratio": 0.0045
+        }
+      ]
+    },
+    {
+      "id": "roth",
+      "name": "Roth IRA",
+      "institution": "Northstar Invest",
+      "type": "retirement",
+      "balance": 0.0,
+      "interest_rate": 0.0,
+      "minimum_payment": 0.0,
+      "holdings": [
+        {
+          "symbol": "NSTM",
+          "name": "Northstar Total US Market Index",
+          "asset_class": "us_equity",
+          "quantity": 48.0,
+          "price": 268.4,
+          "cost_basis": 10200.0,
+          "expense_ratio": 0.0003
+        },
+        {
+          "symbol": "NSIX",
+          "name": "Northstar International Index",
+          "asset_class": "intl_equity",
+          "quantity": 70.0,
+          "price": 61.25,
+          "cost_basis": 4000.0,
+          "expense_ratio": 0.0006
+        }
+      ]
+    },
+    {
+      "id": "cc",
+      "name": "Rewards Visa",
+      "institution": "Crestline Card Services",
+      "type": "credit_card",
+      "balance": 6340.0,
+      "interest_rate": 0.2449,
+      "minimum_payment": 190.0,
+      "holdings": []
+    },
+    {
+      "id": "stu",
+      "name": "Student Loan",
+      "institution": "Federal Loan Servicer (fictional)",
+      "type": "loan",
+      "balance": 18750.0,
+      "interest_rate": 0.0505,
+      "minimum_payment": 240.0,
+      "holdings": []
+    },
+    {
+      "id": "car",
+      "name": "Auto Loan",
+      "institution": "Ridgeway Credit Union",
+      "type": "loan",
+      "balance": 11200.0,
+      "interest_rate": 0.069,
+      "minimum_payment": 385.0,
+      "holdings": []
+    }
+  ],
+  "transactions": [
+    {
+      "id": "t00001",
+      "date": "2025-12-01",
+      "account_id": "chk",
+      "description": "Lumina Robotics payroll",
+      "category": "income",
+      "amount": 3465.0
+    },
+    {
+      "id": "t00004",
+      "date": "2025-12-01",
+      "account_id": "chk",
+      "description": "Parkview Apartments rent",
+      "category": "housing",
+      "amount": -2150.0
+    },
+    {
+      "id": "t00005",
+      "date": "2025-12-03",
+      "account_id": "chk",
+      "description": "BrightGrid Electric",
+      "category": "utilities",
+      "amount": -115.63
+    },
+    {
+      "id": "t00029",
+      "date": "2025-12-03",
+      "account_id": "cc",
+      "description": "Volt Fuel",
+      "category": "transportation",
+      "amount": -43.17
+    },
+    {
+      "id": "t00057",
+      "date": "2025-12-04",
+      "account_id": "cc",
+      "description": "Glow Studio",
+      "category": "personal_care",
+      "amount": -44.93
+    },
+    {
+      "id": "t00006",
+      "date": "2025-12-05",
+      "account_id": "chk",
+      "description": "FiberLink Internet",
+      "category": "utilities",
+      "amount": -70.0
+    },
+    {
+      "id": "t00043",
+      "date": "2025-12-05",
+      "account_id": "cc",
+      "description": "Live at the Vault",
+      "category": "entertainment",
+      "amount": -14.14
+    },
+    {
+      "id": "t00044",
+      "date": "2025-12-05",
+      "account_id": "cc",
+      "description": "Starlight Cinemas",
+      "category": "entertainment",
+      "amount": -8.46
+    },
+    {
+      "id": "t00049",
+      "date": "2025-12-05",
+      "account_id": "chk",
+      "description": "Wellspring Pharmacy",
+      "category": "healthcare",
+      "amount": -8.07
+    },
+    {
+      "id": "t00007",
+      "date": "2025-12-06",
+      "account_id": "cc",
+      "description": "Pulse Mobile",
+      "category": "utilities",
+      "amount": -55.0
+    },
+    {
+      "id": "t00034",
+      "date": "2025-12-06",
+      "account_id": "cc",
+      "description": "CityTransit Pass",
+      "category": "transportation",
+      "amount": -44.87
+    },
+    {
+      "id": "t00035",
+      "date": "2025-12-06",
+      "account_id": "cc",
+      "description": "Pixel Depot",
+      "category": "shopping",
+      "amount": -56.57
+    },
+    {
+      "id": "t00037",
+      "date": "2025-12-06",
+      "account_id": "cc",
+      "description": "HomeNest",
+      "category": "shopping",
+      "amount": -157.02
+    },
+    {
+      "id": "t00040",
+      "date": "2025-12-07",
+      "account_id": "cc",
+      "description": "GameForge",
+      "category": "entertainment",
+      "amount": -13.62
+    },
+    {
+      "id": "t00008",
+      "date": "2025-12-08",
+      "account_id": "chk",
+      "description": "Shieldwell Auto & Renters Insurance",
+      "category": "insurance",
+      "amount": -165.0
+    },
+    {
+      "id": "t00020",
+      "date": "2025-12-09",
+      "account_id": "cc",
+      "description": "FreshCart Market",
+      "category": "groceries",
+      "amount": -39.79
+    },
+    {
+      "id": "t00009",
+      "date": "2025-12-10",
+      "account_id": "cc",
+      "description": "StreamBox + MusicWave + CloudVault",
+      "category": "subscriptions",
+      "amount": -48.97
+    },
+    {
+      "id": "t00010",
+      "date": "2025-12-12",
+      "account_id": "cc",
+      "description": "IronHouse Gym",
+      "category": "subscriptions",
+      "amount": -59.0
+    },
+    {
+      "id": "t00023",
+      "date": "2025-12-12",
+      "account_id": "cc",
+      "description": "Morning Ritual Cafe",
+      "category": "dining",
+      "amount": -102.79
+    },
+    {
+      "id": "t00031",
+      "date": "2025-12-13",
+      "account_id": "cc",
+      "description": "CityTransit Pass",
+      "category": "transportation",
+      "amount": -29.26
+    },
+    {
+      "id": "t00038",
+      "date": "2025-12-13",
+      "account_id": "cc",
+      "description": "HomeNest",
+      "category": "shopping",
+      "amount": -117.15
+    },
+    {
+      "id": "t00052",
+      "date": "2025-12-13",
+      "account_id": "chk",
+      "description": "Northside Clinic copay",
+      "category": "healthcare",
+      "amount": -9.96
+    },
+    {
+      "id": "t00018",
+      "date": "2025-12-14",
+      "account_id": "cc",
+      "description": "FreshCart Market",
+      "category": "groceries",
+      "amount": -107.1
+    },
+    {
+      "id": "t00048",
+      "date": "2025-12-14",
+      "account_id": "cc",
+      "description": "GameForge",
+      "category": "entertainment",
+      "amount": -12.91
+    },
+    {
+      "id": "t00002",
+      "date": "2025-12-15",
+      "account_id": "chk",
+      "description": "Lumina Robotics payroll",
+      "category": "income",
+      "amount": 3465.0
+    },
+    {
+      "id": "t00011",
+      "date": "2025-12-15",
+      "account_id": "chk",
+      "description": "Student loan payment",
+      "category": "debt_payment",
+      "amount": -240.0
+    },
+    {
+      "id": "t00019",
+      "date": "2025-12-15",
+      "account_id": "cc",
+      "description": "Corner Pantry",
+      "category": "groceries",
+      "amount": -31.4
+    },
+    {
+      "id": "t00032",
+      "date": "2025-12-15",
+      "account_id": "cc",
+      "description": "ParkRight",
+      "category": "transportation",
+      "amount": -20.44
+    },
+    {
+      "id": "t00041",
+      "date": "2025-12-16",
+      "account_id": "cc",
+      "description": "Live at the Vault",
+      "category": "entertainment",
+      "amount": -3.6
+    },
+    {
+      "id": "t00054",
+      "date": "2025-12-17",
+      "account_id": "chk",
+      "description": "Northside Clinic copay",
+      "category": "healthcare",
+      "amount": -15.24
+    },
+    {
+      "id": "t00012",
+      "date": "2025-12-18",
+      "account_id": "chk",
+      "description": "Ridgeway auto loan payment",
+      "category": "debt_payment",
+      "amount": -385.0
+    },
+    {
+      "id": "t00015",
+      "date": "2025-12-18",
+      "account_id": "cc",
+      "description": "FreshCart Market",
+      "category": "groceries",
+      "amount": -40.98
+    },
+    {
+      "id": "t00027",
+      "date": "2025-12-18",
+      "account_id": "cc",
+      "description": "Basil & Brick",
+      "category": "dining",
+      "amount": -124.75
+    },
+    {
+      "id": "t00046",
+      "date": "2025-12-18",
+      "account_id": "cc",
+      "description": "Live at the Vault",
+      "category": "entertainment",
+      "amount": -15.66
+    },
+    {
+      "id": "t00013",
+      "date": "2025-12-20",
+      "account_id": "chk",
+      "description": "Transfer to High-Yield Savings",
+      "category": "savings_transfer",
+      "amount": -400.0
+    },
+    {
+      "id": "t00024",
+      "date": "2025-12-20",
+      "account_id": "cc",
+      "description": "Morning Ritual Cafe",
+      "category": "dining",
+      "amount": -89.34
+    },
+    {
+      "id": "t00051",
+      "date": "2025-12-20",
+      "account_id": "chk",
+      "description": "Wellspring Pharmacy",
+      "category": "healthcare",
+      "amount": -4.86
+    },
+    {
+      "id": "t00053",
+      "date": "2025-12-20",
+      "account_id": "chk",
+      "description": "Northside Clinic copay",
+      "category": "healthcare",
+      "amount": -13.72
+    },
+    {
+      "id": "t00039",
+      "date": "2025-12-21",
+      "account_id": "cc",
+      "description": "Pixel Depot",
+      "category": "shopping",
+      "amount": -111.77
+    },
+    {
+      "id": "t00042",
+      "date": "2025-12-21",
+      "account_id": "cc",
+      "description": "Live at the Vault",
+      "category": "entertainment",
+      "amount": -14.38
+    },
+    {
+      "id": "t00014",
+      "date": "2025-12-22",
+      "account_id": "chk",
+      "description": "Rewards Visa payment",
+      "category": "credit_card_payment",
+      "amount": -151.56
+    },
+    {
+      "id": "t00016",
+      "date": "2025-12-23",
+      "account_id": "cc",
+      "description": "Corner Pantry",
+      "category": "groceries",
+      "amount": -127.45
+    },
+    {
+      "id": "t00017",
+      "date": "2025-12-23",
+      "account_id": "cc",
+      "description": "Corner Pantry",
+      "category": "groceries",
+      "amount": -100.99
+    },
+    {
+      "id": "t00022",
+      "date": "2025-12-23",
+      "account_id": "cc",
+      "description": "Greenleaf Grocers",
+      "category": "groceries",
+      "amount": -108.66
+    },
+    {
+      "id": "t00026",
+      "date": "2025-12-24",
+      "account_id": "cc",
+      "description": "Taco Orbit",
+      "category": "dining",
+      "amount": -65.01
+    },
+    {
+      "id": "t00036",
+      "date": "2025-12-24",
+      "account_id": "cc",
+      "description": "Arcadia Outfitters",
+      "category": "shopping",
+      "amount": -64.51
+    },
+    {
+      "id": "t00045",
+      "date": "2025-12-24",
+      "account_id": "cc",
+      "description": "GameForge",
+      "category": "entertainment",
+      "amount": -3.75
+    },
+    {
+      "id": "t00047",
+      "date": "2025-12-24",
+      "account_id": "cc",
+      "description": "GameForge",
+      "category": "entertainment",
+      "amount": -10.79
+    },
+    {
+      "id": "t00021",
+      "date": "2025-12-25",
+      "account_id": "cc",
+      "description": "FreshCart Market",
+      "category": "groceries",
+      "amount": -58.62
+    },
+    {
+      "id": "t00028",
+      "date": "2025-12-25",
+      "account_id": "cc",
+      "description": "CityTransit Pass",
+      "category": "transportation",
+      "amount": -25.69
+    },
+    {
+      "id": "t00055",
+      "date": "2025-12-25",
+      "account_id": "cc",
+      "description": "Glow Studio",
+      "category": "personal_care",
+      "amount": -36.46
+    },
+    {
+      "id": "t00056",
+      "date": "2025-12-25",
+      "account_id": "cc",
+      "description": "Glow Studio",
+      "category": "personal_care",
+      "amount": -13.03
+    },
+    {
+      "id": "t00025",
+      "date": "2025-12-26",
+      "account_id": "cc",
+      "description": "Basil & Brick",
+      "category": "dining",
+      "amount": -207.25
+    },
+    {
+      "id": "t00050",
+      "date": "2025-12-26",
+      "account_id": "chk",
+      "description": "Northside Clinic copay",
+      "category": "healthcare",
+      "amount": -17.19
+    },
+    {
+      "id": "t00033",
+      "date": "2025-12-27",
+      "account_id": "cc",
+      "description": "CityTransit Pass",
+      "category": "transportation",
+      "amount": -14.04
+    },
+    {
+      "id": "t00003",
+      "date": "2025-12-28",
+      "account_id": "sav",
+      "description": "Maplewood HYSA interest",
+      "category": "interest",
+      "amount": 31.84
+    },
+    {
+      "id": "t00030",
+      "date": "2025-12-28",
+      "account_id": "cc",
+      "description": "Volt Fuel",
+      "category": "transportation",
+      "amount": -56.55
+    },
+    {
+      "id": "t00058",
+      "date": "2026-01-01",
+      "account_id": "chk",
+      "description": "Lumina Robotics payroll",
+      "category": "income",
+      "amount": 3465.0
+    },
+    {
+      "id": "t00061",
+      "date": "2026-01-01",
+      "account_id": "chk",
+      "description": "Parkview Apartments rent",
+      "category": "housing",
+      "amount": -2150.0
+    },
+    {
+      "id": "t00076",
+      "date": "2026-01-01",
+      "account_id": "cc",
+      "description": "Corner Pantry",
+      "category": "groceries",
+      "amount": -109.44
+    },
+    {
+      "id": "t00078",
+      "date": "2026-01-01",
+      "account_id": "cc",
+      "description": "FreshCart Market",
+      "category": "groceries",
+      "amount": -49.03
+    },
+    {
+      "id": "t00087",
+      "date": "2026-01-01",
+      "account_id": "cc",
+      "description": "Volt Fuel",
+      "category": "transportation",
+      "amount": -29.76
+    },
+    {
+      "id": "t00089",
+      "date": "2026-01-02",
+      "account_id": "cc",
+      "description": "Volt Fuel",
+      "category": "transportation",
+      "amount": -84.98
+    },
+    {
+      "id": "t00096",
+      "date": "2026-01-02",
+      "account_id": "cc",
+      "description": "GameForge",
+      "category": "entertainment",
+      "amount": -48.57
+    },
+    {
+      "id": "t00100",
+      "date": "2026-01-02",
+      "account_id": "chk",
+      "description": "Wellspring Pharmacy",
+      "category": "healthcare",
+      "amount": -4.73
+    },
+    {
+      "id": "t00105",
+      "date": "2026-01-02",
+      "account_id": "chk",
+      "description": "Wellspring Pharmacy",
+      "category": "healthcare",
+      "amount": -12.99
+    },
+    {
+      "id": "t00108",
+      "date": "2026-01-02",
+      "account_id": "cc",
+      "description": "Clip Joint",
+      "category": "personal_care",
+      "amount": -11.36
+    },
+    {
+      "id": "t00110",
+      "date": "2026-01-02",
+      "account_id": "cc",
+      "description": "Clip Joint",
+      "category": "personal_care",
+      "amount": -10.34
+    },
+    {
+      "id": "t00113",
+      "date": "2026-01-02",
+      "account_id": "cc",
+      "description": "Clip Joint",
+      "category": "personal_care",
+      "amount": -9.94
+    },
+    {
+      "id": "t00062",
+      "date": "2026-01-03",
+      "account_id": "chk",
+      "description": "BrightGrid Electric",
+      "category": "utilities",
+      "amount": -126.34
+    },
+    {
+      "id": "t00090",
+      "date": "2026-01-03",
+      "account_id": "cc",
+      "description": "Volt Fuel",
+      "category": "transportation",
+      "amount": -88.87
+    },
+    {
+      "id": "t00101",
+      "date": "2026-01-03",
+      "account_id": "chk",
+      "description": "Wellspring Pharmacy",
+      "category": "healthcare",
+      "amount": -8.9
+    },
+    {
+      "id": "t00115",
+      "date": "2026-01-03",
+      "account_id": "cc",
+      "description": "Clip Joint",
+      "category": "personal_care",
+      "amount": -4.5
+    },
+    {
+      "id": "t00086",
+      "date": "2026-01-04",
+      "account_id": "cc",
+      "description": "Noodle Theory",
+      "category": "dining",
+      "amount": -38.44
+    },
+    {
+      "id": "t00098",
+      "date": "2026-01-04",
+      "account_id": "cc",
+      "description": "Starlight Cinemas",
+      "category": "entertainment",
+      "amount": -34.56
+    },
+    {
+      "id": "t00063",
+      "date": "2026-01-05",
+      "account_id": "chk",
+      "description": "FiberLink Internet",
+      "category": "utilities",
+      "amount": -70.0
+    },
+    {
+      "id": "t00073",
+      "date": "2026-01-05",
+      "account_id": "cc",
+      "description": "Greenleaf Grocers",
+      "category": "groceries",
+      "amount": -45.58
+    },
+    {
+      "id": "t00064",
+      "date": "2026-01-06",
+      "account_id": "cc",
+      "description": "Pulse Mobile",
+      "category": "utilities",
+      "amount": -55.0
+    },
+    {
+      "id": "t00102",
+      "date": "2026-01-06",
+      "account_id": "chk",
+      "description": "Northside Clinic copay",
+      "category": "healthcare",
+      "amount": -4.11
+    },
+    {
+      "id": "t00082",
+      "date": "2026-01-07",
+      "account_id": "cc",
+      "description": "Noodle Theory",
+      "category": "dining",
+      "amount": -80.3
+    },
+    {
+      "id": "t00104",
+      "date": "2026-01-07",
+      "account_id": "chk",
+      "description": "Northside Clinic copay",
+      "category": "healthcare",
+      "amount": -8.01
+    },
+    {
+      "id": "t00065",
+      "date": "2026-01-08",
+      "account_id": "chk",
+      "description": "Shieldwell Auto & Renters Insurance",
+      "category": "insurance",
+      "amount": -165.0
+    },
+    {
+      "id": "t00081",
+      "date": "2026-01-09",
+      "account_id": "cc",
+      "description": "Taco Orbit",
+      "category": "dining",
+      "amount": -33.44
+    },
+    {
+      "id": "t00066",
+      "date": "2026-01-10",
+      "account_id": "cc",
+      "description": "StreamBox + MusicWave + CloudVault",
+      "category": "subscriptions",
+      "amount": -48.97
+    },
+    {
+      "id": "t00077",
+      "date": "2026-01-11",
+      "account_id": "cc",
+      "description": "Greenleaf Grocers",
+      "category": "groceries",
+      "amount": -105.3
+    },
+    {
+      "id": "t00067",
+      "date": "2026-01-12",
+      "account_id": "cc",
+      "description": "IronHouse Gym",
+      "category": "subscriptions",
+      "amount": -59.0
+    },
+    {
+      "id": "t00079",
+      "date": "2026-01-12",
+      "account_id": "cc",
+      "description": "Greenleaf Grocers",
+      "category": "groceries",
+      "amount": -82.52
+    },
+    {
+      "id": "t00084",
+      "date": "2026-01-13",
+      "account_id": "cc",
+      "description": "Morning Ritual Cafe",
+      "category": "dining",
+      "amount": -112.44
+    },
+    {
+      "id": "t00106",
+      "date": "2026-01-13",
+      "account_id": "chk",
+      "description": "Wellspring Pharmacy",
+      "category": "healthcare",
+      "amount": -3.33
+    },
+    {
+      "id": "t00107",
+      "date": "2026-01-13",
+      "account_id": "chk",
+      "description": "Northside Clinic copay",
+      "category": "healthcare",
+      "amount": -12.19
+    },
+    {
+      "id": "t00059",
+      "date": "2026-01-15",
+      "account_id": "chk",
+      "description": "Lumina Robotics payroll",
+      "category": "income",
+      "amount": 3465.0
+    },
+    {
+      "id": "t00068",
+      "date": "2026-01-15",
+      "account_id": "chk",
+      "description": "Student loan payment",
+      "category": "debt_payment",
+      "amount": -240.0
+    },
+    {
+      "id": "t00085",
+      "date": "2026-01-15",
+      "account_id": "cc",
+      "description": "Taco Orbit",
+      "category": "dining",
+      "amount": -113.06
+    },
+    {
+      "id": "t00080",
+      "date": "2026-01-16",
+      "account_id": "cc",
+      "description": "Noodle Theory",
+      "category": "dining",
+      "amount": -134.26
+    },
+    {
+      "id": "t00092",
+      "date": "2026-01-16",
+      "account_id": "cc",
+      "description": "Arcadia Outfitters",
+      "category": "shopping",
+      "amount": -84.75
+    },
+    {
+      "id": "t00103",
+      "date": "2026-01-16",
+      "account_id": "chk",
+      "description": "Northside Clinic copay",
+      "category": "healthcare",
+      "amount": -4.64
+    },
+    {
+      "id": "t00112",
+      "date": "2026-01-17",
+      "account_id": "cc",
+      "description": "Clip Joint",
+      "category": "personal_care",
+      "amount": -11.34
+    },
+    {
+      "id": "t00069",
+      "date": "2026-01-18",
+      "account_id": "chk",
+      "description": "Ridgeway auto loan payment",
+      "category": "debt_payment",
+      "amount": -385.0
+    },
+    {
+      "id": "t00075",
+      "date": "2026-01-18",
+      "account_id": "cc",
+      "description": "Corner Pantry",
+      "category": "groceries",
+      "amount": -37.25
+    },
+    {
+      "id": "t00091",
+      "date": "2026-01-19",
+      "account_id": "cc",
+      "description": "Pixel Depot",
+      "category": "shopping",
+      "amount": -59.16
+    },
+    {
+      "id": "t00111",
+      "date": "2026-01-19",
+      "account_id": "cc",
+      "description": "Glow Studio",
+      "category": "personal_care",
+      "amount": -10.73
+    },
+    {
+      "id": "t00070",
+      "date": "2026-01-20",
+      "account_id": "chk",
+      "description": "Transfer to High-Yield Savings",
+      "category": "savings_transfer",
+      "amount": -400.0
+    },
+    {
+      "id": "t00072",
+      "date": "2026-01-20",
+      "account_id": "cc",
+      "description": "FreshCart Market",
+      "category": "groceries",
+      "amount": -105.82
+    },
+    {
+      "id": "t00097",
+      "date": "2026-01-21",
+      "account_id": "cc",
+      "description": "GameForge",
+      "category": "entertainment",
+      "amount": -31.35
+    },
+    {
+      "id": "t00071",
+      "date": "2026-01-22",
+      "account_id": "chk",
+      "description": "Rewards Visa payment",
+      "category": "credit_card_payment",
+      "amount": -151.56
+    },
+    {
+      "id": "t00116",
+      "date": "2026-01-22",
+      "account_id": "cc",
+      "description": "Clip Joint",
+      "category": "personal_care",
+      "amount": -4.82
+    },
+    {
+      "id": "t00083",
+      "date": "2026-01-23",
+      "account_id": "cc",
+      "description": "Morning Ritual Cafe",
+      "category": "dining",
+      "amount": -31.51
+    },
+    {
+      "id": "t00088",
+      "date": "2026-01-23",
+      "account_id": "cc",
+      "description": "ParkRight",
+      "category": "transportation",
+      "amount": -24.91
+    },
+    {
+      "id": "t00109",
+      "date": "2026-01-24",
+      "account_id": "cc",
+      "description": "Glow Studio",
+      "category": "personal_care",
+      "amount": -5.6
+    },
+    {
+      "id": "t00074",
+      "date": "2026-01-25",
+      "account_id": "cc",
+      "description": "FreshCart Market",
+      "category": "groceries",
+      "amount": -68.91
+    },
+    {
+      "id": "t00093",
+      "date": "2026-01-26",
+      "account_id": "cc",
+      "description": "HomeNest",
+      "category": "shopping",
+      "amount": -91.41
+    },
+    {
+      "id": "t00094",
+      "date": "2026-01-26",
+      "account_id": "cc",
+      "description": "HomeNest",
+      "category": "shopping",
+      "amount": -114.17
+    },
+    {
+      "id": "t00060",
+      "date": "2026-01-28",
+      "account_id": "sav",
+      "description": "Maplewood HYSA interest",
+      "category": "interest",
+      "amount": 30.61
+    },
+    {
+      "id": "t00095",
+      "date": "2026-01-28",
+      "account_id": "cc",
+      "description": "GameForge",
+      "category": "entertainment",
+      "amount": -16.64
+    },
+    {
+      "id": "t00099",
+      "date": "2026-01-28",
+      "account_id": "chk",
+      "description": "Wellspring Pharmacy",
+      "category": "healthcare",
+      "amount": -3.74
+    },
+    {
+      "id": "t00114",
+      "date": "2026-01-28",
+      "account_id": "cc",
+      "description": "Clip Joint",
+      "category": "personal_care",
+      "amount": -7.92
+    },
+    {
+      "id": "t00117",
+      "date": "2026-02-01",
+      "account_id": "chk",
+      "description": "Lumina Robotics payroll",
+      "category": "income",
+      "amount": 3465.0
+    },
+    {
+      "id": "t00120",
+      "date": "2026-02-01",
+      "account_id": "chk",
+      "description": "Parkview Apartments rent",
+      "category": "housing",
+      "amount": -2150.0
+    },
+    {
+      "id": "t00135",
+      "date": "2026-02-01",
+      "account_id": "cc",
+      "description": "Taco Orbit",
+      "category": "dining",
+      "amount": -102.13
+    },
+    {
+      "id": "t00121",
+      "date": "2026-02-03",
+      "account_id": "chk",
+      "description": "BrightGrid Electric",
+      "category": "utilities",
+      "amount": -138.54
+    },
+    {
+      "id": "t00137",
+      "date": "2026-02-03",
+      "account_id": "cc",
+      "description": "Noodle Theory",
+      "category": "dining",
+      "amount": -85.71
+    },
+    {
+      "id": "t00142",
+      "date": "2026-02-04",
+      "account_id": "cc",
+      "description": "Pixel Depot",
+      "category": "shopping",
+      "amount": -18.27
+    },
+    {
+      "id": "t00151",
+      "date": "2026-02-04",
+      "account_id": "cc",
+      "description": "Starlight Cinemas",
+      "category": "entertainment",
+      "amount": -22.32
+    },
+    {
+      "id": "t00122",
+      "date": "2026-02-05",
+      "account_id": "chk",
+      "description": "FiberLink Internet",
+      "category": "utilities",
+      "amount": -70.0
+    },
+    {
+      "id": "t00156",
+      "date": "2026-02-05",
+      "account_id": "cc",
+      "description": "Live at the Vault",
+      "category": "entertainment",
+      "amount": -7.84
+    },
+    {
+      "id": "t00157",
+      "date": "2026-02-05",
+      "account_id": "cc",
+      "description": "Starlight Cinemas",
+      "category": "entertainment",
+      "amount": -13.91
+    },
+    {
+      "id": "t00123",
+      "date": "2026-02-06",
+      "account_id": "cc",
+      "description": "Pulse Mobile",
+      "category": "utilities",
+      "amount": -55.0
+    },
+    {
+      "id": "t00147",
+      "date": "2026-02-07",
+      "account_id": "cc",
+      "description": "Pixel Depot",
+      "category": "shopping",
+      "amount": -29.39
+    },
+    {
+      "id": "t00124",
+      "date": "2026-02-08",
+      "account_id": "chk",
+      "description": "Shieldwell Auto & Renters Insurance",
+      "category": "insurance",
+      "amount": -165.0
+    },
+    {
+      "id": "t00162",
+      "date": "2026-02-08",
+      "account_id": "chk",
+      "description": "Wellspring Pharmacy",
+      "category": "healthcare",
+      "amount": -12.81
+    },
+    {
+      "id": "t00168",
+      "date": "2026-02-08",
+      "account_id": "cc",
+      "description": "Clip Joint",
+      "category": "personal_care",
+      "amount": -20.14
+    },
+    {
+      "id": "t00132",
+      "date": "2026-02-09",
+      "account_id": "cc",
+      "description": "FreshCart Market",
+      "category": "groceries",
+      "amount": -157.82
+    },
+    {
+      "id": "t00144",
+      "date": "2026-02-09",
+      "account_id": "cc",
+      "description": "HomeNest",
+      "category": "shopping",
+      "amount": -43.91
+    },
+    {
+      "id": "t00164",
+      "date": "2026-02-09",
+      "account_id": "cc",
+      "description": "Clip Joint",
+      "category": "personal_care",
+      "amount": -17.72
+    },
+    {
+      "id": "t00125",
+      "date": "2026-02-10",
+      "account_id": "cc",
+      "description": "StreamBox + MusicWave + CloudVault",
+      "category": "subscriptions",
+      "amount": -48.97
+    },
+    {
+      "id": "t00126",
+      "date": "2026-02-12",
+      "account_id": "cc",
+      "description": "IronHouse Gym",
+      "category": "subscriptions",
+      "amount": -59.0
+    },
+    {
+      "id": "t00160",
+      "date": "2026-02-12",
+      "account_id": "chk",
+      "description": "Northside Clinic copay",
+      "category": "healthcare",
+      "amount": -26.92
+    },
+    {
+      "id": "t00166",
+      "date": "2026-02-13",
+      "account_id": "cc",
+      "description": "Clip Joint",
+      "category": "personal_care",
+      "amount": -21.4
+    },
+    {
+      "id": "t00118",
+      "date": "2026-02-15",
+      "account_id": "chk",
+      "description": "Lumina Robotics payroll",
+      "category": "income",
+      "amount": 3465.0
+    },
+    {
+      "id": "t00127",
+      "date": "2026-02-15",
+      "account_id": "chk",
+      "description": "Student loan payment",
+      "category": "debt_payment",
+      "amount": -240.0
+    },
+    {
+      "id": "t00131",
+      "date": "2026-02-17",
+      "account_id": "cc",
+      "description": "Greenleaf Grocers",
+      "category": "groceries",
+      "amount": -208.84
+    },
+    {
+      "id": "t00138",
+      "date": "2026-02-17",
+      "account_id": "cc",
+      "description": "Morning Ritual Cafe",
+      "category": "dining",
+      "amount": -88.49
+    },
+    {
+      "id": "t00128",
+      "date": "2026-02-18",
+      "account_id": "chk",
+      "description": "Ridgeway auto loan payment",
+      "category": "debt_payment",
+      "amount": -385.0
+    },
+    {
+      "id": "t00143",
+      "date": "2026-02-18",
+      "account_id": "cc",
+      "description": "Arcadia Outfitters",
+      "category": "shopping",
+      "amount": -89.43
+    },
+    {
+      "id": "t00150",
+      "date": "2026-02-18",
+      "account_id": "cc",
+      "description": "Starlight Cinemas",
+      "category": "entertainment",
+      "amount": -18.09
+    },
+    {
+      "id": "t00153",
+      "date": "2026-02-18",
+      "account_id": "cc",
+      "description": "Starlight Cinemas",
+      "category": "entertainment",
+      "amount": -11.57
+    },
+    {
+      "id": "t00155",
+      "date": "2026-02-19",
+      "account_id": "cc",
+      "description": "GameForge",
+      "category": "entertainment",
+      "amount": -25.58
+    },
+    {
+      "id": "t00129",
+      "date": "2026-02-20",
+      "account_id": "chk",
+      "description": "Transfer to High-Yield Savings",
+      "category": "savings_transfer",
+      "amount": -400.0
+    },
+    {
+      "id": "t00136",
+      "date": "2026-02-20",
+      "account_id": "cc",
+      "description": "Basil & Brick",
+      "category": "dining",
+      "amount": -149.43
+    },
+    {
+      "id": "t00141",
+      "date": "2026-02-20",
+      "account_id": "cc",
+      "description": "ParkRight",
+      "category": "transportation",
+      "amount": -40.22
+    },
+    {
+      "id": "t00145",
+      "date": "2026-02-20",
+      "account_id": "cc",
+      "description": "Arcadia Outfitters",
+      "category": "shopping",
+      "amount": -75.92
+    },
+    {
+      "id": "t00161",
+      "date": "2026-02-20",
+      "account_id": "chk",
+      "description": "Wellspring Pharmacy",
+      "category": "healthcare",
+      "amount": -5.51
+    },
+    {
+      "id": "t00148",
+      "date": "2026-02-21",
+      "account_id": "cc",
+      "description": "HomeNest",
+      "category": "shopping",
+      "amount": -27.74
+    },
+    {
+      "id": "t00130",
+      "date": "2026-02-22",
+      "account_id": "chk",
+      "description": "Rewards Visa payment",
+      "category": "credit_card_payment",
+      "amount": -151.56
+    },
+    {
+      "id": "t00133",
+      "date": "2026-02-22",
+      "account_id": "cc",
+      "description": "Corner Pantry",
+      "category": "groceries",
+      "amount": -199.74
+    },
+    {
+      "id": "t00158",
+      "date": "2026-02-22",
+      "account_id": "chk",
+      "description": "Wellspring Pharmacy",
+      "category": "healthcare",
+      "amount": -12.97
+    },
+    {
+      "id": "t00159",
+      "date": "2026-02-22",
+      "account_id": "chk",
+      "description": "Wellspring Pharmacy",
+      "category": "healthcare",
+      "amount": -26.02
+    },
+    {
+      "id": "t00140",
+      "date": "2026-02-23",
+      "account_id": "cc",
+      "description": "CityTransit Pass",
+      "category": "transportation",
+      "amount": -64.03
+    },
+    {
+      "id": "t00146",
+      "date": "2026-02-23",
+      "account_id": "cc",
+      "description": "HomeNest",
+      "category": "shopping",
+      "amount": -100.15
+    },
+    {
+      "id": "t00149",
+      "date": "2026-02-23",
+      "account_id": "cc",
+      "description": "Live at the Vault",
+      "category": "entertainment",
+      "amount": -5.44
+    },
+    {
+      "id": "t00152",
+      "date": "2026-02-23",
+      "account_id": "cc",
+      "description": "Starlight Cinemas",
+      "category": "entertainment",
+      "amount": -5.29
+    },
+    {
+      "id": "t00134",
+      "date": "2026-02-25",
+      "account_id": "cc",
+      "description": "Basil & Brick",
+      "category": "dining",
+      "amount": -75.2
+    },
+    {
+      "id": "t00163",
+      "date": "2026-02-26",
+      "account_id": "cc",
+      "description": "Clip Joint",
+      "category": "personal_care",
+      "amount": -4.25
+    },
+    {
+      "id": "t00165",
+      "date": "2026-02-26",
+      "account_id": "cc",
+      "description": "Clip Joint",
+      "category": "personal_care",
+      "amount": -10.07
+    },
+    {
+      "id": "t00139",
+      "date": "2026-02-27",
+      "account_id": "cc",
+      "description": "ParkRight",
+      "category": "transportation",
+      "amount": -121.34
+    },
+    {
+      "id": "t00154",
+      "date": "2026-02-27",
+      "account_id": "cc",
+      "description": "Live at the Vault",
+      "category": "entertainment",
+      "amount": -7.17
+    },
+    {
+      "id": "t00119",
+      "date": "2026-02-28",
+      "account_id": "sav",
+      "description": "Maplewood HYSA interest",
+      "category": "interest",
+      "amount": 30.42
+    },
+    {
+      "id": "t00167",
+      "date": "2026-02-28",
+      "account_id": "cc",
+      "description": "Glow Studio",
+      "category": "personal_care",
+      "amount": -18.97
+    },
+    {
+      "id": "t00169",
+      "date": "2026-03-01",
+      "account_id": "chk",
+      "description": "Lumina Robotics payroll",
+      "category": "income",
+      "amount": 3465.0
+    },
+    {
+      "id": "t00173",
+      "date": "2026-03-01",
+      "account_id": "chk",
+      "description": "Parkview Apartments rent",
+      "category": "housing",
+      "amount": -2150.0
+    },
+    {
+      "id": "t00174",
+      "date": "2026-03-03",
+      "account_id": "chk",
+      "description": "BrightGrid Electric",
+      "category": "utilities",
+      "amount": -86.51
+    },
+    {
+      "id": "t00175",
+      "date": "2026-03-05",
+      "account_id": "chk",
+      "description": "FiberLink Internet",
+      "category": "utilities",
+      "amount": -70.0
+    },
+    {
+      "id": "t00176",
+      "date": "2026-03-06",
+      "account_id": "cc",
+      "description": "Pulse Mobile",
+      "category": "utilities",
+      "amount": -55.0
+    },
+    {
+      "id": "t00209",
+      "date": "2026-03-06",
+      "account_id": "cc",
+      "description": "GameForge",
+      "category": "entertainment",
+      "amount": -13.17
+    },
+    {
+      "id": "t00222",
+      "date": "2026-03-06",
+      "account_id": "cc",
+      "description": "Glow Studio",
+      "category": "personal_care",
+      "amount": -3.09
+    },
+    {
+      "id": "t00201",
+      "date": "2026-03-07",
+      "account_id": "cc",
+      "description": "HomeNest",
+      "category": "shopping",
+      "amount": -80.92
+    },
+    {
+      "id": "t00177",
+      "date": "2026-03-08",
+      "account_id": "chk",
+      "description": "Shieldwell Auto & Renters Insurance",
+      "category": "insurance",
+      "amount": -165.0
+    },
+    {
+      "id": "t00215",
+      "date": "2026-03-08",
+      "account_id": "chk",
+      "description": "Wellspring Pharmacy",
+      "category": "healthcare",
+      "amount": -24.3
+    },
+    {
+      "id": "t00184",
+      "date": "2026-03-09",
+      "account_id": "cc",
+      "description": "FreshCart Market",
+      "category": "groceries",
+      "amount": -156.11
+    },
+    {
+      "id": "t00192",
+      "date": "2026-03-09",
+      "account_id": "cc",
+      "description": "Basil & Brick",
+      "category": "dining",
+      "amount": -55.62
+    },
+    {
+      "id": "t00178",
+      "date": "2026-03-10",
+      "account_id": "cc",
+      "description": "StreamBox + MusicWave + CloudVault",
+      "category": "subscriptions",
+      "amount": -48.97
+    },
+    {
+      "id": "t00198",
+      "date": "2026-03-11",
+      "account_id": "cc",
+      "description": "HomeNest",
+      "category": "shopping",
+      "amount": -98.8
+    },
+    {
+      "id": "t00204",
+      "date": "2026-03-11",
+      "account_id": "cc",
+      "description": "Live at the Vault",
+      "category": "entertainment",
+      "amount": -29.83
+    },
+    {
+      "id": "t00179",
+      "date": "2026-03-12",
+      "account_id": "cc",
+      "description": "IronHouse Gym",
+      "category": "subscriptions",
+      "amount": -59.0
+    },
+    {
+      "id": "t00186",
+      "date": "2026-03-12",
+      "account_id": "cc",
+      "description": "Corner Pantry",
+      "category": "groceries",
+      "amount": -64.69
+    },
+    {
+      "id": "t00196",
+      "date": "2026-03-12",
+      "account_id": "cc",
+      "description": "CityTransit Pass",
+      "category": "transportation",
+      "amount": -73.02
+    },
+    {
+      "id": "t00191",
+      "date": "2026-03-13",
+      "account_id": "cc",
+      "description": "Noodle Theory",
+      "category": "dining",
+      "amount": -83.94
+    },
+    {
+      "id": "t00190",
+      "date": "2026-03-14",
+      "account_id": "cc",
+      "description": "Basil & Brick",
+      "category": "dining",
+      "amount": -209.65
+    },
+    {
+      "id": "t00202",
+      "date": "2026-03-14",
+      "account_id": "cc",
+      "description": "GameForge",
+      "category": "entertainment",
+      "amount": -30.85
+    },
+    {
+      "id": "t00170",
+      "date": "2026-03-15",
+      "account_id": "chk",
+      "description": "Lumina Robotics payroll",
+      "category": "income",
+      "amount": 3465.0
+    },
+    {
+      "id": "t00171",
+      "date": "2026-03-15",
+      "account_id": "chk",
+      "description": "Lumina Robotics annual bonus (net)",
+      "category": "income",
+      "amount": 6800.0
+    },
+    {
+      "id": "t00180",
+      "date": "2026-03-15",
+      "account_id": "chk",
+      "description": "Student loan payment",
+      "category": "debt_payment",
+      "amount": -240.0
+    },
+    {
+      "id": "t00205",
+      "date": "2026-03-15",
+      "account_id": "cc",
+      "description": "Live at the Vault",
+      "category": "entertainment",
+      "amount": -22.06
+    },
+    {
+      "id": "t00211",
+      "date": "2026-03-15",
+      "account_id": "chk",
+      "description": "Northside Clinic copay",
+      "category": "healthcare",
+      "amount": -7.08
+    },
+    {
+      "id": "t00223",
+      "date": "2026-03-15",
+      "account_id": "cc",
+      "description": "Glow Studio",
+      "category": "personal_care",
+      "amount": -5.55
+    },
+    {
+      "id": "t00210",
+      "date": "2026-03-16",
+      "account_id": "chk",
+      "description": "Wellspring Pharmacy",
+      "category": "healthcare",
+      "amount": -19.78
+    },
+    {
+      "id": "t00214",
+      "date": "2026-03-16",
+      "account_id": "chk",
+      "description": "Northside Clinic copay",
+      "category": "healthcare",
+      "amount": -12.32
+    },
+    {
+      "id": "t00187",
+      "date": "2026-03-17",
+      "account_id": "cc",
+      "description": "Greenleaf Grocers",
+      "category": "groceries",
+      "amount": -131.55
+    },
+    {
+      "id": "t00207",
+      "date": "2026-03-17",
+      "account_id": "cc",
+      "description": "Live at the Vault",
+      "category": "entertainment",
+      "amount": -20.23
+    },
+    {
+      "id": "t00181",
+      "date": "2026-03-18",
+      "account_id": "chk",
+      "description": "Ridgeway auto loan payment",
+      "category": "debt_payment",
+      "amount": -385.0
+    },
+    {
+      "id": "t00200",
+      "date": "2026-03-18",
+      "account_id": "cc",
+      "description": "Arcadia Outfitters",
+      "category": "shopping",
+      "amount": -125.88
+    },
+    {
+      "id": "t00182",
+      "date": "2026-03-20",
+      "account_id": "chk",
+      "description": "Transfer to High-Yield Savings",
+      "category": "savings_transfer",
+      "amount": -400.0
+    },
+    {
+      "id": "t00203",
+      "date": "2026-03-20",
+      "account_id": "cc",
+      "description": "GameForge",
+      "category": "entertainment",
+      "amount": -23.73
+    },
+    {
+      "id": "t00220",
+      "date": "2026-03-20",
+      "account_id": "cc",
+      "description": "Glow Studio",
+      "category": "personal_care",
+      "amount": -14.31
+    },
+    {
+      "id": "t00212",
+      "date": "2026-03-21",
+      "account_id": "chk",
+      "description": "Wellspring Pharmacy",
+      "category": "healthcare",
+      "amount": -27.81
+    },
+    {
+      "id": "t00216",
+      "date": "2026-03-21",
+      "account_id": "chk",
+      "description": "Wellspring Pharmacy",
+      "category": "healthcare",
+      "amount": -8.38
+    },
+    {
+      "id": "t00183",
+      "date": "2026-03-22",
+      "account_id": "chk",
+      "description": "Rewards Visa payment",
+      "category": "credit_card_payment",
+      "amount": -151.56
+    },
+    {
+      "id": "t00188",
+      "date": "2026-03-22",
+      "account_id": "cc",
+      "description": "Corner Pantry",
+      "category": "groceries",
+      "amount": -91.54
+    },
+    {
+      "id": "t00195",
+      "date": "2026-03-22",
+      "account_id": "cc",
+      "description": "Volt Fuel",
+      "category": "transportation",
+      "amount": -82.87
+    },
+    {
+      "id": "t00197",
+      "date": "2026-03-22",
+      "account_id": "cc",
+      "description": "HomeNest",
+      "category": "shopping",
+      "amount": -94.2
+    },
+    {
+      "id": "t00206",
+      "date": "2026-03-22",
+      "account_id": "cc",
+      "description": "Starlight Cinemas",
+      "category": "entertainment",
+      "amount": -13.55
+    },
+    {
+      "id": "t00218",
+      "date": "2026-03-22",
+      "account_id": "cc",
+      "description": "Glow Studio",
+      "category": "personal_care",
+      "amount": -7.73
+    },
+    {
+      "id": "t00193",
+      "date": "2026-03-23",
+      "account_id": "cc",
+      "description": "Taco Orbit",
+      "category": "dining",
+      "amount": -114.44
+    },
+    {
+      "id": "t00199",
+      "date": "2026-03-23",
+      "account_id": "cc",
+      "description": "HomeNest",
+      "category": "shopping",
+      "amount": -37.15
+    },
+    {
+      "id": "t00213",
+      "date": "2026-03-23",
+      "account_id": "chk",
+      "description": "Northside Clinic copay",
+      "category": "healthcare",
+      "amount": -10.5
+    },
+    {
+      "id": "t00189",
+      "date": "2026-03-24",
+      "account_id": "cc",
+      "description": "Morning Ritual Cafe",
+      "category": "dining",
+      "amount": -68.27
+    },
+    {
+      "id": "t00194",
+      "date": "2026-03-24",
+      "account_id": "cc",
+      "description": "ParkRight",
+      "category": "transportation",
+      "amount": -59.27
+    },
+    {
+      "id": "t00185",
+      "date": "2026-03-25",
+      "account_id": "cc",
+      "description": "Greenleaf Grocers",
+      "category": "groceries",
+      "amount": -163.87
+    },
+    {
+      "id": "t00217",
+      "date": "2026-03-25",
+      "account_id": "chk",
+      "description": "Wellspring Pharmacy",
+      "category": "healthcare",
+      "amount": -5.94
+    },
+    {
+      "id": "t00219",
+      "date": "2026-03-25",
+      "account_id": "cc",
+      "description": "Glow Studio",
+      "category": "personal_care",
+      "amount": -4.65
+    },
+    {
+      "id": "t00224",
+      "date": "2026-03-25",
+      "account_id": "cc",
+      "description": "Clip Joint",
+      "category": "personal_care",
+      "amount": -12.96
+    },
+    {
+      "id": "t00226",
+      "date": "2026-03-25",
+      "account_id": "cc",
+      "description": "Glow Studio",
+      "category": "personal_care",
+      "amount": -12.38
+    },
+    {
+      "id": "t00208",
+      "date": "2026-03-26",
+      "account_id": "cc",
+      "description": "GameForge",
+      "category": "entertainment",
+      "amount": -5.42
+    },
+    {
+      "id": "t00221",
+      "date": "2026-03-27",
+      "account_id": "cc",
+      "description": "Glow Studio",
+      "category": "personal_care",
+      "amount": -8.87
+    },
+    {
+      "id": "t00225",
+      "date": "2026-03-27",
+      "account_id": "cc",
+      "description": "Glow Studio",
+      "category": "personal_care",
+      "amount": -8.11
+    },
+    {
+      "id": "t00172",
+      "date": "2026-03-28",
+      "account_id": "sav",
+      "description": "Maplewood HYSA interest",
+      "category": "interest",
+      "amount": 32.9
+    },
+    {
+      "id": "t00227",
+      "date": "2026-04-01",
+      "account_id": "chk",
+      "description": "Lumina Robotics payroll",
+      "category": "income",
+      "amount": 3465.0
+    },
+    {
+      "id": "t00230",
+      "date": "2026-04-01",
+      "account_id": "chk",
+      "description": "Parkview Apartments rent",
+      "category": "housing",
+      "amount": -2150.0
+    },
+    {
+      "id": "t00252",
+      "date": "2026-04-01",
+      "account_id": "cc",
+      "description": "CityTransit Pass",
+      "category": "transportation",
+      "amount": -40.89
+    },
+    {
+      "id": "t00265",
+      "date": "2026-04-02",
+      "account_id": "cc",
+      "description": "Starlight Cinemas",
+      "category": "entertainment",
+      "amount": -68.45
+    },
+    {
+      "id": "t00231",
+      "date": "2026-04-03",
+      "account_id": "chk",
+      "description": "BrightGrid Electric",
+      "category": "utilities",
+      "amount": -81.86
+    },
+    {
+      "id": "t00264",
+      "date": "2026-04-03",
+      "account_id": "cc",
+      "description": "GameForge",
+      "category": "entertainment",
+      "amount": -14.98
+    },
+    {
+      "id": "t00272",
+      "date": "2026-04-03",
+      "account_id": "cc",
+      "description": "Clip Joint",
+      "category": "personal_care",
+      "amount": -4.35
+    },
+    {
+      "id": "t00273",
+      "date": "2026-04-04",
+      "account_id": "cc",
+      "description": "Glow Studio",
+      "category": "personal_care",
+      "amount": -6.11
+    },
+    {
+      "id": "t00232",
+      "date": "2026-04-05",
+      "account_id": "chk",
+      "description": "FiberLink Internet",
+      "category": "utilities",
+      "amount": -70.0
+    },
+    {
+      "id": "t00241",
+      "date": "2026-04-05",
+      "account_id": "cc",
+      "description": "Corner Pantry",
+      "category": "groceries",
+      "amount": -122.99
+    },
+    {
+      "id": "t00256",
+      "date": "2026-04-05",
+      "account_id": "cc",
+      "description": "HomeNest",
+      "category": "shopping",
+      "amount": -51.17
+    },
+    {
+      "id": "t00233",
+      "date": "2026-04-06",
+      "account_id": "cc",
+      "description": "Pulse Mobile",
+      "category": "utilities",
+      "amount": -55.0
+    },
+    {
+      "id": "t00257",
+      "date": "2026-04-06",
+      "account_id": "cc",
+      "description": "Arcadia Outfitters",
+      "category": "shopping",
+      "amount": -25.12
+    },
+    {
+      "id": "t00242",
+      "date": "2026-04-07",
+      "account_id": "cc",
+      "description": "FreshCart Market",
+      "category": "groceries",
+      "amount": -250.88
+    },
+    {
+      "id": "t00278",
+      "date": "2026-04-07",
+      "account_id": "cc",
+      "description": "Skyway Airlines + Harbor Inn",
+      "category": "travel",
+      "amount": -1203.58
+    },
+    {
+      "id": "t00234",
+      "date": "2026-04-08",
+      "account_id": "chk",
+      "description": "Shieldwell Auto & Renters Insurance",
+      "category": "insurance",
+      "amount": -165.0
+    },
+    {
+      "id": "t00249",
+      "date": "2026-04-08",
+      "account_id": "cc",
+      "description": "CityTransit Pass",
+      "category": "transportation",
+      "amount": -45.46
+    },
+    {
+      "id": "t00250",
+      "date": "2026-04-08",
+      "account_id": "cc",
+      "description": "CityTransit Pass",
+      "category": "transportation",
+      "amount": -49.78
+    },
+    {
+      "id": "t00263",
+      "date": "2026-04-08",
+      "account_id": "cc",
+      "description": "GameForge",
+      "category": "entertainment",
+      "amount": -56.39
+    },
+    {
+      "id": "t00258",
+      "date": "2026-04-09",
+      "account_id": "cc",
+      "description": "HomeNest",
+      "category": "shopping",
+      "amount": -63.04
+    },
+    {
+      "id": "t00262",
+      "date": "2026-04-09",
+      "account_id": "cc",
+      "description": "HomeNest",
+      "category": "shopping",
+      "amount": -17.41
+    },
+    {
+      "id": "t00235",
+      "date": "2026-04-10",
+      "account_id": "cc",
+      "description": "StreamBox + MusicWave + CloudVault",
+      "category": "subscriptions",
+      "amount": -48.97
+    },
+    {
+      "id": "t00244",
+      "date": "2026-04-11",
+      "account_id": "cc",
+      "description": "Corner Pantry",
+      "category": "groceries",
+      "amount": -80.53
+    },
+    {
+      "id": "t00253",
+      "date": "2026-04-11",
+      "account_id": "cc",
+      "description": "ParkRight",
+      "category": "transportation",
+      "amount": -32.2
+    },
+    {
+      "id": "t00259",
+      "date": "2026-04-11",
+      "account_id": "cc",
+      "description": "Arcadia Outfitters",
+      "category": "shopping",
+      "amount": -17.4
+    },
+    {
+      "id": "t00261",
+      "date": "2026-04-11",
+      "account_id": "cc",
+      "description": "HomeNest",
+      "category": "shopping",
+      "amount": -58.61
+    },
+    {
+      "id": "t00236",
+      "date": "2026-04-12",
+      "account_id": "cc",
+      "description": "IronHouse Gym",
+      "category": "subscriptions",
+      "amount": -59.0
+    },
+    {
+      "id": "t00276",
+      "date": "2026-04-12",
+      "account_id": "cc",
+      "description": "Glow Studio",
+      "category": "personal_care",
+      "amount": -9.27
+    },
+    {
+      "id": "t00270",
+      "date": "2026-04-13",
+      "account_id": "cc",
+      "description": "Glow Studio",
+      "category": "personal_care",
+      "amount": -10.98
+    },
+    {
+      "id": "t00243",
+      "date": "2026-04-14",
+      "account_id": "cc",
+      "description": "Greenleaf Grocers",
+      "category": "groceries",
+      "amount": -64.4
+    },
+    {
+      "id": "t00251",
+      "date": "2026-04-14",
+      "account_id": "cc",
+      "description": "CityTransit Pass",
+      "category": "transportation",
+      "amount": -26.71
+    },
+    {
+      "id": "t00228",
+      "date": "2026-04-15",
+      "account_id": "chk",
+      "description": "Lumina Robotics payroll",
+      "category": "income",
+      "amount": 3465.0
+    },
+    {
+      "id": "t00237",
+      "date": "2026-04-15",
+      "account_id": "chk",
+      "description": "Student loan payment",
+      "category": "debt_payment",
+      "amount": -240.0
+    },
+    {
+      "id": "t00245",
+      "date": "2026-04-15",
+      "account_id": "cc",
+      "description": "Greenleaf Grocers",
+      "category": "groceries",
+      "amount": -133.82
+    },
+    {
+      "id": "t00260",
+      "date": "2026-04-15",
+      "account_id": "cc",
+      "description": "HomeNest",
+      "category": "shopping",
+      "amount": -45.54
+    },
+    {
+      "id": "t00268",
+      "date": "2026-04-15",
+      "account_id": "chk",
+      "description": "Northside Clinic copay",
+      "category": "healthcare",
+      "amount": -26.44
+    },
+    {
+      "id": "t00248",
+      "date": "2026-04-16",
+      "account_id": "cc",
+      "description": "Basil & Brick",
+      "category": "dining",
+      "amount": -293.78
+    },
+    {
+      "id": "t00238",
+      "date": "2026-04-18",
+      "account_id": "chk",
+      "description": "Ridgeway auto loan payment",
+      "category": "debt_payment",
+      "amount": -385.0
+    },
+    {
+      "id": "t00246",
+      "date": "2026-04-19",
+      "account_id": "cc",
+      "description": "Basil & Brick",
+      "category": "dining",
+      "amount": -108.18
+    },
+    {
+      "id": "t00267",
+      "date": "2026-04-19",
+      "account_id": "chk",
+      "description": "Wellspring Pharmacy",
+      "category": "healthcare",
+      "amount": -16.53
+    },
+    {
+      "id": "t00239",
+      "date": "2026-04-20",
+      "account_id": "chk",
+      "description": "Transfer to High-Yield Savings",
+      "category": "savings_transfer",
+      "amount": -400.0
+    },
+    {
+      "id": "t00255",
+      "date": "2026-04-21",
+      "account_id": "cc",
+      "description": "HomeNest",
+      "category": "shopping",
+      "amount": -27.99
+    },
+    {
+      "id": "t00240",
+      "date": "2026-04-22",
+      "account_id": "chk",
+      "description": "Rewards Visa payment",
+      "category": "credit_card_payment",
+      "amount": -151.56
+    },
+    {
+      "id": "t00254",
+      "date": "2026-04-22",
+      "account_id": "cc",
+      "description": "CityTransit Pass",
+      "category": "transportation",
+      "amount": -34.66
+    },
+    {
+      "id": "t00266",
+      "date": "2026-04-22",
+      "account_id": "chk",
+      "description": "Wellspring Pharmacy",
+      "category": "healthcare",
+      "amount": -29.96
+    },
+    {
+      "id": "t00277",
+      "date": "2026-04-22",
+      "account_id": "cc",
+      "description": "Glow Studio",
+      "category": "personal_care",
+      "amount": -13.24
+    },
+    {
+      "id": "t00271",
+      "date": "2026-04-23",
+      "account_id": "cc",
+      "description": "Clip Joint",
+      "category": "personal_care",
+      "amount": -11.69
+    },
+    {
+      "id": "t00269",
+      "date": "2026-04-25",
+      "account_id": "chk",
+      "description": "Northside Clinic copay",
+      "category": "healthcare",
+      "amount": -24.47
+    },
+    {
+      "id": "t00275",
+      "date": "2026-04-26",
+      "account_id": "cc",
+      "description": "Clip Joint",
+      "category": "personal_care",
+      "amount": -13.49
+    },
+    {
+      "id": "t00229",
+      "date": "2026-04-28",
+      "account_id": "sav",
+      "description": "Maplewood HYSA interest",
+      "category": "interest",
+      "amount": 31.76
+    },
+    {
+      "id": "t00247",
+      "date": "2026-04-28",
+      "account_id": "cc",
+      "description": "Taco Orbit",
+      "category": "dining",
+      "amount": -164.9
+    },
+    {
+      "id": "t00274",
+      "date": "2026-04-28",
+      "account_id": "cc",
+      "description": "Clip Joint",
+      "category": "personal_care",
+      "amount": -9.31
+    },
+    {
+      "id": "t00279",
+      "date": "2026-05-01",
+      "account_id": "chk",
+      "description": "Lumina Robotics payroll",
+      "category": "income",
+      "amount": 3465.0
+    },
+    {
+      "id": "t00282",
+      "date": "2026-05-01",
+      "account_id": "chk",
+      "description": "Parkview Apartments rent",
+      "category": "housing",
+      "amount": -2150.0
+    },
+    {
+      "id": "t00321",
+      "date": "2026-05-02",
+      "account_id": "cc",
+      "description": "GameForge",
+      "category": "entertainment",
+      "amount": -12.01
+    },
+    {
+      "id": "t00283",
+      "date": "2026-05-03",
+      "account_id": "chk",
+      "description": "BrightGrid Electric",
+      "category": "utilities",
+      "amount": -96.24
+    },
+    {
+      "id": "t00306",
+      "date": "2026-05-03",
+      "account_id": "cc",
+      "description": "Noodle Theory",
+      "category": "dining",
+      "amount": -144.85
+    },
+    {
+      "id": "t00327",
+      "date": "2026-05-03",
+      "account_id": "chk",
+      "description": "Northside Clinic copay",
+      "category": "healthcare",
+      "amount": -20.74
+    },
+    {
+      "id": "t00325",
+      "date": "2026-05-04",
+      "account_id": "cc",
+      "description": "Starlight Cinemas",
+      "category": "entertainment",
+      "amount": -8.56
+    },
+    {
+      "id": "t00284",
+      "date": "2026-05-05",
+      "account_id": "chk",
+      "description": "FiberLink Internet",
+      "category": "utilities",
+      "amount": -70.0
+    },
+    {
+      "id": "t00323",
+      "date": "2026-05-05",
+      "account_id": "cc",
+      "description": "GameForge",
+      "category": "entertainment",
+      "amount": -17.08
+    },
+    {
+      "id": "t00330",
+      "date": "2026-05-05",
+      "account_id": "chk",
+      "description": "Wellspring Pharmacy",
+      "category": "healthcare",
+      "amount": -5.59
+    },
+    {
+      "id": "t00285",
+      "date": "2026-05-06",
+      "account_id": "cc",
+      "description": "Pulse Mobile",
+      "category": "utilities",
+      "amount": -55.0
+    },
+    {
+      "id": "t00338",
+      "date": "2026-05-06",
+      "account_id": "cc",
+      "description": "Clip Joint",
+      "category": "personal_care",
+      "amount": -4.62
+    },
+    {
+      "id": "t00339",
+      "date": "2026-05-06",
+      "account_id": "cc",
+      "description": "Clip Joint",
+      "category": "personal_care",
+      "amount": -7.84
+    },
+    {
+      "id": "t00316",
+      "date": "2026-05-07",
+      "account_id": "cc",
+      "description": "Arcadia Outfitters",
+      "category": "shopping",
+      "amount": -72.43
+    },
+    {
+      "id": "t00286",
+      "date": "2026-05-08",
+      "account_id": "chk",
+      "description": "Shieldwell Auto & Renters Insurance",
+      "category": "insurance",
+      "amount": -165.0
+    },
+    {
+      "id": "t00301",
+      "date": "2026-05-08",
+      "account_id": "cc",
+      "description": "Greenleaf Grocers",
+      "category": "groceries",
+      "amount": -96.45
+    },
+    {
+      "id": "t00308",
+      "date": "2026-05-08",
+      "account_id": "cc",
+      "description": "CityTransit Pass",
+      "category": "transportation",
+      "amount": -30.88
+    },
+    {
+      "id": "t00300",
+      "date": "2026-05-09",
+      "account_id": "cc",
+      "description": "Greenleaf Grocers",
+      "category": "groceries",
+      "amount": -81.85
+    },
+    {
+      "id": "t00318",
+      "date": "2026-05-09",
+      "account_id": "cc",
+      "description": "Pixel Depot",
+      "category": "shopping",
+      "amount": -74.13
+    },
+    {
+      "id": "t00320",
+      "date": "2026-05-09",
+      "account_id": "cc",
+      "description": "Starlight Cinemas",
+      "category": "entertainment",
+      "amount": -19.3
+    },
+    {
+      "id": "t00337",
+      "date": "2026-05-09",
+      "account_id": "cc",
+      "description": "Clip Joint",
+      "category": "personal_care",
+      "amount": -10.75
+    },
+    {
+      "id": "t00287",
+      "date": "2026-05-10",
+      "account_id": "cc",
+      "description": "StreamBox + MusicWave + CloudVault",
+      "category": "subscriptions",
+      "amount": -48.97
+    },
+    {
+      "id": "t00322",
+      "date": "2026-05-10",
+      "account_id": "cc",
+      "description": "GameForge",
+      "category": "entertainment",
+      "amount": -15.75
+    },
+    {
+      "id": "t00332",
+      "date": "2026-05-10",
+      "account_id": "cc",
+      "description": "Glow Studio",
+      "category": "personal_care",
+      "amount": -5.47
+    },
+    {
+      "id": "t00333",
+      "date": "2026-05-10",
+      "account_id": "cc",
+      "description": "Clip Joint",
+      "category": "personal_care",
+      "amount": -12.95
+    },
+    {
+      "id": "t00298",
+      "date": "2026-05-11",
+      "account_id": "cc",
+      "description": "FreshCart Market",
+      "category": "groceries",
+      "amount": -40.03
+    },
+    {
+      "id": "t00302",
+      "date": "2026-05-11",
+      "account_id": "cc",
+      "description": "Morning Ritual Cafe",
+      "category": "dining",
+      "amount": -33.2
+    },
+    {
+      "id": "t00314",
+      "date": "2026-05-11",
+      "account_id": "cc",
+      "description": "CityTransit Pass",
+      "category": "transportation",
+      "amount": -20.21
+    },
+    {
+      "id": "t00288",
+      "date": "2026-05-12",
+      "account_id": "cc",
+      "description": "IronHouse Gym",
+      "category": "subscriptions",
+      "amount": -59.0
+    },
+    {
+      "id": "t00310",
+      "date": "2026-05-12",
+      "account_id": "cc",
+      "description": "CityTransit Pass",
+      "category": "transportation",
+      "amount": -27.65
+    },
+    {
+      "id": "t00312",
+      "date": "2026-05-12",
+      "account_id": "cc",
+      "description": "CityTransit Pass",
+      "category": "transportation",
+      "amount": -26.51
+    },
+    {
+      "id": "t00307",
+      "date": "2026-05-13",
+      "account_id": "cc",
+      "description": "ParkRight",
+      "category": "transportation",
+      "amount": -24.8
+    },
+    {
+      "id": "t00280",
+      "date": "2026-05-15",
+      "account_id": "chk",
+      "description": "Lumina Robotics payroll",
+      "category": "income",
+      "amount": 3465.0
+    },
+    {
+      "id": "t00289",
+      "date": "2026-05-15",
+      "account_id": "chk",
+      "description": "Student loan payment",
+      "category": "debt_payment",
+      "amount": -240.0
+    },
+    {
+      "id": "t00295",
+      "date": "2026-05-15",
+      "account_id": "cc",
+      "description": "Greenleaf Grocers",
+      "category": "groceries",
+      "amount": -63.76
+    },
+    {
+      "id": "t00331",
+      "date": "2026-05-15",
+      "account_id": "cc",
+      "description": "Glow Studio",
+      "category": "personal_care",
+      "amount": -8.28
+    },
+    {
+      "id": "t00328",
+      "date": "2026-05-16",
+      "account_id": "chk",
+      "description": "Wellspring Pharmacy",
+      "category": "healthcare",
+      "amount": -8.05
+    },
+    {
+      "id": "t00305",
+      "date": "2026-05-17",
+      "account_id": "cc",
+      "description": "Noodle Theory",
+      "category": "dining",
+      "amount": -59.83
+    },
+    {
+      "id": "t00290",
+      "date": "2026-05-18",
+      "account_id": "chk",
+      "description": "Ridgeway auto loan payment",
+      "category": "debt_payment",
+      "amount": -385.0
+    },
+    {
+      "id": "t00304",
+      "date": "2026-05-18",
+      "account_id": "cc",
+      "description": "Basil & Brick",
+      "category": "dining",
+      "amount": -55.43
+    },
+    {
+      "id": "t00311",
+      "date": "2026-05-18",
+      "account_id": "cc",
+      "description": "ParkRight",
+      "category": "transportation",
+      "amount": -37.29
+    },
+    {
+      "id": "t00297",
+      "date": "2026-05-19",
+      "account_id": "cc",
+      "description": "Greenleaf Grocers",
+      "category": "groceries",
+      "amount": -74.82
+    },
+    {
+      "id": "t00319",
+      "date": "2026-05-19",
+      "account_id": "cc",
+      "description": "Pixel Depot",
+      "category": "shopping",
+      "amount": -90.49
+    },
+    {
+      "id": "t00326",
+      "date": "2026-05-19",
+      "account_id": "cc",
+      "description": "Live at the Vault",
+      "category": "entertainment",
+      "amount": -29.33
+    },
+    {
+      "id": "t00329",
+      "date": "2026-05-19",
+      "account_id": "chk",
+      "description": "Wellspring Pharmacy",
+      "category": "healthcare",
+      "amount": -18.89
+    },
+    {
+      "id": "t00291",
+      "date": "2026-05-20",
+      "account_id": "chk",
+      "description": "Transfer to High-Yield Savings",
+      "category": "savings_transfer",
+      "amount": -400.0
+    },
+    {
+      "id": "t00293",
+      "date": "2026-05-20",
+      "account_id": "cc",
+      "description": "Corner Pantry",
+      "category": "groceries",
+      "amount": -78.28
+    },
+    {
+      "id": "t00303",
+      "date": "2026-05-20",
+      "account_id": "cc",
+      "description": "Morning Ritual Cafe",
+      "category": "dining",
+      "amount": -152.57
+    },
+    {
+      "id": "t00334",
+      "date": "2026-05-20",
+      "account_id": "cc",
+      "description": "Clip Joint",
+      "category": "personal_care",
+      "amount": -3.46
+    },
+    {
+      "id": "t00336",
+      "date": "2026-05-21",
+      "account_id": "cc",
+      "description": "Clip Joint",
+      "category": "personal_care",
+      "amount": -8.75
+    },
+    {
+      "id": "t00292",
+      "date": "2026-05-22",
+      "account_id": "chk",
+      "description": "Rewards Visa payment",
+      "category": "credit_card_payment",
+      "amount": -151.56
+    },
+    {
+      "id": "t00309",
+      "date": "2026-05-22",
+      "account_id": "cc",
+      "description": "ParkRight",
+      "category": "transportation",
+      "amount": -18.01
+    },
+    {
+      "id": "t00315",
+      "date": "2026-05-23",
+      "account_id": "cc",
+      "description": "Arcadia Outfitters",
+      "category": "shopping",
+      "amount": -33.85
+    },
+    {
+      "id": "t00313",
+      "date": "2026-05-24",
+      "account_id": "cc",
+      "description": "ParkRight",
+      "category": "transportation",
+      "amount": -8.88
+    },
+    {
+      "id": "t00317",
+      "date": "2026-05-24",
+      "account_id": "cc",
+      "description": "HomeNest",
+      "category": "shopping",
+      "amount": -40.53
+    },
+    {
+      "id": "t00294",
+      "date": "2026-05-25",
+      "account_id": "cc",
+      "description": "Greenleaf Grocers",
+      "category": "groceries",
+      "amount": -71.85
+    },
+    {
+      "id": "t00335",
+      "date": "2026-05-25",
+      "account_id": "cc",
+      "description": "Clip Joint",
+      "category": "personal_care",
+      "amount": -10.46
+    },
+    {
+      "id": "t00296",
+      "date": "2026-05-27",
+      "account_id": "cc",
+      "description": "Corner Pantry",
+      "category": "groceries",
+      "amount": -123.8
+    },
+    {
+      "id": "t00299",
+      "date": "2026-05-27",
+      "account_id": "cc",
+      "description": "FreshCart Market",
+      "category": "groceries",
+      "amount": -42.66
+    },
+    {
+      "id": "t00281",
+      "date": "2026-05-28",
+      "account_id": "sav",
+      "description": "Maplewood HYSA interest",
+      "category": "interest",
+      "amount": 30.05
+    },
+    {
+      "id": "t00324",
+      "date": "2026-05-28",
+      "account_id": "cc",
+      "description": "Live at the Vault",
+      "category": "entertainment",
+      "amount": -15.16
+    },
+    {
+      "id": "t00340",
+      "date": "2026-06-01",
+      "account_id": "chk",
+      "description": "Lumina Robotics payroll",
+      "category": "income",
+      "amount": 3465.0
+    },
+    {
+      "id": "t00343",
+      "date": "2026-06-01",
+      "account_id": "chk",
+      "description": "Parkview Apartments rent",
+      "category": "housing",
+      "amount": -2150.0
+    },
+    {
+      "id": "t00376",
+      "date": "2026-06-02",
+      "account_id": "cc",
+      "description": "HomeNest",
+      "category": "shopping",
+      "amount": -38.77
+    },
+    {
+      "id": "t00344",
+      "date": "2026-06-03",
+      "account_id": "chk",
+      "description": "BrightGrid Electric",
+      "category": "utilities",
+      "amount": -85.21
+    },
+    {
+      "id": "t00357",
+      "date": "2026-06-03",
+      "account_id": "cc",
+      "description": "Basil & Brick",
+      "category": "dining",
+      "amount": -63.33
+    },
+    {
+      "id": "t00377",
+      "date": "2026-06-03",
+      "account_id": "cc",
+      "description": "HomeNest",
+      "category": "shopping",
+      "amount": -35.2
+    },
+    {
+      "id": "t00371",
+      "date": "2026-06-04",
+      "account_id": "cc",
+      "description": "Arcadia Outfitters",
+      "category": "shopping",
+      "amount": -27.67
+    },
+    {
+      "id": "t00384",
+      "date": "2026-06-04",
+      "account_id": "cc",
+      "description": "Starlight Cinemas",
+      "category": "entertainment",
+      "amount": -8.18
+    },
+    {
+      "id": "t00345",
+      "date": "2026-06-05",
+      "account_id": "chk",
+      "description": "FiberLink Internet",
+      "category": "utilities",
+      "amount": -70.0
+    },
+    {
+      "id": "t00346",
+      "date": "2026-06-06",
+      "account_id": "cc",
+      "description": "Pulse Mobile",
+      "category": "utilities",
+      "amount": -55.0
+    },
+    {
+      "id": "t00358",
+      "date": "2026-06-06",
+      "account_id": "cc",
+      "description": "Morning Ritual Cafe",
+      "category": "dining",
+      "amount": -83.37
+    },
+    {
+      "id": "t00380",
+      "date": "2026-06-07",
+      "account_id": "cc",
+      "description": "Live at the Vault",
+      "category": "entertainment",
+      "amount": -25.06
+    },
+    {
+      "id": "t00347",
+      "date": "2026-06-08",
+      "account_id": "chk",
+      "description": "Shieldwell Auto & Renters Insurance",
+      "category": "insurance",
+      "amount": -165.0
+    },
+    {
+      "id": "t00403",
+      "date": "2026-06-08",
+      "account_id": "cc",
+      "description": "Glow Studio",
+      "category": "personal_care",
+      "amount": -9.61
+    },
+    {
+      "id": "t00356",
+      "date": "2026-06-09",
+      "account_id": "cc",
+      "description": "Corner Pantry",
+      "category": "groceries",
+      "amount": -242.18
+    },
+    {
+      "id": "t00363",
+      "date": "2026-06-09",
+      "account_id": "cc",
+      "description": "Taco Orbit",
+      "category": "dining",
+      "amount": -75.5
+    },
+    {
+      "id": "t00348",
+      "date": "2026-06-10",
+      "account_id": "cc",
+      "description": "StreamBox + MusicWave + CloudVault",
+      "category": "subscriptions",
+      "amount": -48.97
+    },
+    {
+      "id": "t00374",
+      "date": "2026-06-10",
+      "account_id": "cc",
+      "description": "Pixel Depot",
+      "category": "shopping",
+      "amount": -58.69
+    },
+    {
+      "id": "t00382",
+      "date": "2026-06-10",
+      "account_id": "cc",
+      "description": "Live at the Vault",
+      "category": "entertainment",
+      "amount": -15.66
+    },
+    {
+      "id": "t00370",
+      "date": "2026-06-11",
+      "account_id": "cc",
+      "description": "Pixel Depot",
+      "category": "shopping",
+      "amount": -37.16
+    },
+    {
+      "id": "t00372",
+      "date": "2026-06-11",
+      "account_id": "cc",
+      "description": "HomeNest",
+      "category": "shopping",
+      "amount": -69.26
+    },
+    {
+      "id": "t00349",
+      "date": "2026-06-12",
+      "account_id": "cc",
+      "description": "IronHouse Gym",
+      "category": "subscriptions",
+      "amount": -59.0
+    },
+    {
+      "id": "t00397",
+      "date": "2026-06-12",
+      "account_id": "cc",
+      "description": "Glow Studio",
+      "category": "personal_care",
+      "amount": -11.04
+    },
+    {
+      "id": "t00375",
+      "date": "2026-06-13",
+      "account_id": "cc",
+      "description": "Pixel Depot",
+      "category": "shopping",
+      "amount": -67.64
+    },
+    {
+      "id": "t00393",
+      "date": "2026-06-13",
+      "account_id": "chk",
+      "description": "Wellspring Pharmacy",
+      "category": "healthcare",
+      "amount": -12.15
+    },
+    {
+      "id": "t00390",
+      "date": "2026-06-14",
+      "account_id": "chk",
+      "description": "Northside Clinic copay",
+      "category": "healthcare",
+      "amount": -5.39
+    },
+    {
+      "id": "t00341",
+      "date": "2026-06-15",
+      "account_id": "chk",
+      "description": "Lumina Robotics payroll",
+      "category": "income",
+      "amount": 3465.0
+    },
+    {
+      "id": "t00350",
+      "date": "2026-06-15",
+      "account_id": "chk",
+      "description": "Student loan payment",
+      "category": "debt_payment",
+      "amount": -240.0
+    },
+    {
+      "id": "t00354",
+      "date": "2026-06-15",
+      "account_id": "cc",
+      "description": "FreshCart Market",
+      "category": "groceries",
+      "amount": -115.72
+    },
+    {
+      "id": "t00360",
+      "date": "2026-06-15",
+      "account_id": "cc",
+      "description": "Basil & Brick",
+      "category": "dining",
+      "amount": -54.76
+    },
+    {
+      "id": "t00361",
+      "date": "2026-06-15",
+      "account_id": "cc",
+      "description": "Morning Ritual Cafe",
+      "category": "dining",
+      "amount": -62.34
+    },
+    {
+      "id": "t00392",
+      "date": "2026-06-15",
+      "account_id": "chk",
+      "description": "Wellspring Pharmacy",
+      "category": "healthcare",
+      "amount": -20.44
+    },
+    {
+      "id": "t00396",
+      "date": "2026-06-15",
+      "account_id": "cc",
+      "description": "Glow Studio",
+      "category": "personal_care",
+      "amount": -6.03
+    },
+    {
+      "id": "t00399",
+      "date": "2026-06-15",
+      "account_id": "cc",
+      "description": "Glow Studio",
+      "category": "personal_care",
+      "amount": -2.26
+    },
+    {
+      "id": "t00369",
+      "date": "2026-06-16",
+      "account_id": "cc",
+      "description": "ParkRight",
+      "category": "transportation",
+      "amount": -43.81
+    },
+    {
+      "id": "t00388",
+      "date": "2026-06-16",
+      "account_id": "chk",
+      "description": "Northside Clinic copay",
+      "category": "healthcare",
+      "amount": -13.79
+    },
+    {
+      "id": "t00391",
+      "date": "2026-06-16",
+      "account_id": "chk",
+      "description": "Wellspring Pharmacy",
+      "category": "healthcare",
+      "amount": -21.9
+    },
+    {
+      "id": "t00389",
+      "date": "2026-06-17",
+      "account_id": "chk",
+      "description": "Northside Clinic copay",
+      "category": "healthcare",
+      "amount": -13.82
+    },
+    {
+      "id": "t00351",
+      "date": "2026-06-18",
+      "account_id": "chk",
+      "description": "Ridgeway auto loan payment",
+      "category": "debt_payment",
+      "amount": -385.0
+    },
+    {
+      "id": "t00381",
+      "date": "2026-06-18",
+      "account_id": "cc",
+      "description": "Starlight Cinemas",
+      "category": "entertainment",
+      "amount": -18.09
+    },
+    {
+      "id": "t00398",
+      "date": "2026-06-18",
+      "account_id": "cc",
+      "description": "Glow Studio",
+      "category": "personal_care",
+      "amount": -5.22
+    },
+    {
+      "id": "t00364",
+      "date": "2026-06-19",
+      "account_id": "cc",
+      "description": "Volt Fuel",
+      "category": "transportation",
+      "amount": -38.61
+    },
+    {
+      "id": "t00367",
+      "date": "2026-06-19",
+      "account_id": "cc",
+      "description": "Volt Fuel",
+      "category": "transportation",
+      "amount": -17.72
+    },
+    {
+      "id": "t00402",
+      "date": "2026-06-19",
+      "account_id": "cc",
+      "description": "Glow Studio",
+      "category": "personal_care",
+      "amount": -8.72
+    },
+    {
+      "id": "t00352",
+      "date": "2026-06-20",
+      "account_id": "chk",
+      "description": "Transfer to High-Yield Savings",
+      "category": "savings_transfer",
+      "amount": -400.0
+    },
+    {
+      "id": "t00359",
+      "date": "2026-06-20",
+      "account_id": "cc",
+      "description": "Morning Ritual Cafe",
+      "category": "dining",
+      "amount": -45.97
+    },
+    {
+      "id": "t00394",
+      "date": "2026-06-20",
+      "account_id": "chk",
+      "description": "Wellspring Pharmacy",
+      "category": "healthcare",
+      "amount": -5.83
+    },
+    {
+      "id": "t00378",
+      "date": "2026-06-21",
+      "account_id": "cc",
+      "description": "Live at the Vault",
+      "category": "entertainment",
+      "amount": -12.74
+    },
+    {
+      "id": "t00385",
+      "date": "2026-06-21",
+      "account_id": "cc",
+      "description": "GameForge",
+      "category": "entertainment",
+      "amount": -11.85
+    },
+    {
+      "id": "t00353",
+      "date": "2026-06-22",
+      "account_id": "chk",
+      "description": "Rewards Visa payment",
+      "category": "credit_card_payment",
+      "amount": -151.56
+    },
+    {
+      "id": "t00355",
+      "date": "2026-06-22",
+      "account_id": "cc",
+      "description": "FreshCart Market",
+      "category": "groceries",
+      "amount": -243.25
+    },
+    {
+      "id": "t00362",
+      "date": "2026-06-23",
+      "account_id": "cc",
+      "description": "Taco Orbit",
+      "category": "dining",
+      "amount": -81.51
+    },
+    {
+      "id": "t00373",
+      "date": "2026-06-23",
+      "account_id": "cc",
+      "description": "HomeNest",
+      "category": "shopping",
+      "amount": -36.79
+    },
+    {
+      "id": "t00383",
+      "date": "2026-06-23",
+      "account_id": "cc",
+      "description": "Live at the Vault",
+      "category": "entertainment",
+      "amount": -12.94
+    },
+    {
+      "id": "t00401",
+      "date": "2026-06-23",
+      "account_id": "cc",
+      "description": "Clip Joint",
+      "category": "personal_care",
+      "amount": -11.59
+    },
+    {
+      "id": "t00365",
+      "date": "2026-06-25",
+      "account_id": "cc",
+      "description": "ParkRight",
+      "category": "transportation",
+      "amount": -33.2
+    },
+    {
+      "id": "t00368",
+      "date": "2026-06-25",
+      "account_id": "cc",
+      "description": "Volt Fuel",
+      "category": "transportation",
+      "amount": -36.12
+    },
+    {
+      "id": "t00379",
+      "date": "2026-06-25",
+      "account_id": "cc",
+      "description": "Starlight Cinemas",
+      "category": "entertainment",
+      "amount": -15.07
+    },
+    {
+      "id": "t00386",
+      "date": "2026-06-26",
+      "account_id": "cc",
+      "description": "Starlight Cinemas",
+      "category": "entertainment",
+      "amount": -20.18
+    },
+    {
+      "id": "t00366",
+      "date": "2026-06-27",
+      "account_id": "cc",
+      "description": "CityTransit Pass",
+      "category": "transportation",
+      "amount": -9.33
+    },
+    {
+      "id": "t00387",
+      "date": "2026-06-27",
+      "account_id": "chk",
+      "description": "Wellspring Pharmacy",
+      "category": "healthcare",
+      "amount": -6.58
+    },
+    {
+      "id": "t00342",
+      "date": "2026-06-28",
+      "account_id": "sav",
+      "description": "Maplewood HYSA interest",
+      "category": "interest",
+      "amount": 28.94
+    },
+    {
+      "id": "t00395",
+      "date": "2026-06-28",
+      "account_id": "cc",
+      "description": "Clip Joint",
+      "category": "personal_care",
+      "amount": -11.78
+    },
+    {
+      "id": "t00400",
+      "date": "2026-06-28",
+      "account_id": "cc",
+      "description": "Clip Joint",
+      "category": "personal_care",
+      "amount": -10.35
+    },
+    {
+      "id": "t00404",
+      "date": "2026-07-01",
+      "account_id": "chk",
+      "description": "Lumina Robotics payroll",
+      "category": "income",
+      "amount": 3465.0
+    },
+    {
+      "id": "t00407",
+      "date": "2026-07-01",
+      "account_id": "chk",
+      "description": "Parkview Apartments rent",
+      "category": "housing",
+      "amount": -2150.0
+    },
+    {
+      "id": "t00434",
+      "date": "2026-07-01",
+      "account_id": "cc",
+      "description": "Volt Fuel",
+      "category": "transportation",
+      "amount": -68.4
+    },
+    {
+      "id": "t00456",
+      "date": "2026-07-02",
+      "account_id": "cc",
+      "description": "Glow Studio",
+      "category": "personal_care",
+      "amount": -7.27
+    },
+    {
+      "id": "t00408",
+      "date": "2026-07-03",
+      "account_id": "chk",
+      "description": "BrightGrid Electric",
+      "category": "utilities",
+      "amount": -133.62
+    },
+    {
+      "id": "t00436",
+      "date": "2026-07-03",
+      "account_id": "cc",
+      "description": "Pixel Depot",
+      "category": "shopping",
+      "amount": -32.2
+    },
+    {
+      "id": "t00458",
+      "date": "2026-07-03",
+      "account_id": "cc",
+      "description": "Glow Studio",
+      "category": "personal_care",
+      "amount": -15.6
+    },
+    {
+      "id": "t00421",
+      "date": "2026-07-04",
+      "account_id": "cc",
+      "description": "Corner Pantry",
+      "category": "groceries",
+      "amount": -89.52
+    },
+    {
+      "id": "t00409",
+      "date": "2026-07-05",
+      "account_id": "chk",
+      "description": "FiberLink Internet",
+      "category": "utilities",
+      "amount": -70.0
+    },
+    {
+      "id": "t00425",
+      "date": "2026-07-05",
+      "account_id": "cc",
+      "description": "FreshCart Market",
+      "category": "groceries",
+      "amount": -29.43
+    },
+    {
+      "id": "t00453",
+      "date": "2026-07-05",
+      "account_id": "cc",
+      "description": "Clip Joint",
+      "category": "personal_care",
+      "amount": -16.16
+    },
+    {
+      "id": "t00410",
+      "date": "2026-07-06",
+      "account_id": "cc",
+      "description": "Pulse Mobile",
+      "category": "utilities",
+      "amount": -55.0
+    },
+    {
+      "id": "t00435",
+      "date": "2026-07-06",
+      "account_id": "cc",
+      "description": "Arcadia Outfitters",
+      "category": "shopping",
+      "amount": -53.56
+    },
+    {
+      "id": "t00441",
+      "date": "2026-07-06",
+      "account_id": "cc",
+      "description": "Starlight Cinemas",
+      "category": "entertainment",
+      "amount": -23.31
+    },
+    {
+      "id": "t00411",
+      "date": "2026-07-08",
+      "account_id": "chk",
+      "description": "Shieldwell Auto & Renters Insurance",
+      "category": "insurance",
+      "amount": -165.0
+    },
+    {
+      "id": "t00430",
+      "date": "2026-07-08",
+      "account_id": "cc",
+      "description": "Morning Ritual Cafe",
+      "category": "dining",
+      "amount": -101.04
+    },
+    {
+      "id": "t00439",
+      "date": "2026-07-08",
+      "account_id": "cc",
+      "description": "HomeNest",
+      "category": "shopping",
+      "amount": -92.48
+    },
+    {
+      "id": "t00448",
+      "date": "2026-07-09",
+      "account_id": "chk",
+      "description": "Wellspring Pharmacy",
+      "category": "healthcare",
+      "amount": -17.89
+    },
+    {
+      "id": "t00412",
+      "date": "2026-07-10",
+      "account_id": "cc",
+      "description": "StreamBox + MusicWave + CloudVault",
+      "category": "subscriptions",
+      "amount": -48.97
+    },
+    {
+      "id": "t00455",
+      "date": "2026-07-10",
+      "account_id": "cc",
+      "description": "Glow Studio",
+      "category": "personal_care",
+      "amount": -6.29
+    },
+    {
+      "id": "t00427",
+      "date": "2026-07-11",
+      "account_id": "cc",
+      "description": "Taco Orbit",
+      "category": "dining",
+      "amount": -69.05
+    },
+    {
+      "id": "t00459",
+      "date": "2026-07-11",
+      "account_id": "cc",
+      "description": "Glow Studio",
+      "category": "personal_care",
+      "amount": -14.21
+    },
+    {
+      "id": "t00413",
+      "date": "2026-07-12",
+      "account_id": "cc",
+      "description": "IronHouse Gym",
+      "category": "subscriptions",
+      "amount": -59.0
+    },
+    {
+      "id": "t00424",
+      "date": "2026-07-14",
+      "account_id": "cc",
+      "description": "Corner Pantry",
+      "category": "groceries",
+      "amount": -105.07
+    },
+    {
+      "id": "t00405",
+      "date": "2026-07-15",
+      "account_id": "chk",
+      "description": "Lumina Robotics payroll",
+      "category": "income",
+      "amount": 3465.0
+    },
+    {
+      "id": "t00414",
+      "date": "2026-07-15",
+      "account_id": "chk",
+      "description": "Student loan payment",
+      "category": "debt_payment",
+      "amount": -240.0
+    },
+    {
+      "id": "t00422",
+      "date": "2026-07-15",
+      "account_id": "cc",
+      "description": "FreshCart Market",
+      "category": "groceries",
+      "amount": -76.86
+    },
+    {
+      "id": "t00432",
+      "date": "2026-07-15",
+      "account_id": "cc",
+      "description": "Volt Fuel",
+      "category": "transportation",
+      "amount": -52.01
+    },
+    {
+      "id": "t00442",
+      "date": "2026-07-15",
+      "account_id": "cc",
+      "description": "Live at the Vault",
+      "category": "entertainment",
+      "amount": -16.01
+    },
+    {
+      "id": "t00446",
+      "date": "2026-07-15",
+      "account_id": "cc",
+      "description": "Live at the Vault",
+      "category": "entertainment",
+      "amount": -38.83
+    },
+    {
+      "id": "t00415",
+      "date": "2026-07-18",
+      "account_id": "chk",
+      "description": "Ridgeway auto loan payment",
+      "category": "debt_payment",
+      "amount": -385.0
+    },
+    {
+      "id": "t00426",
+      "date": "2026-07-18",
+      "account_id": "cc",
+      "description": "Taco Orbit",
+      "category": "dining",
+      "amount": -95.14
+    },
+    {
+      "id": "t00418",
+      "date": "2026-07-19",
+      "account_id": "cc",
+      "description": "Greenleaf Grocers",
+      "category": "groceries",
+      "amount": -100.44
+    },
+    {
+      "id": "t00443",
+      "date": "2026-07-19",
+      "account_id": "cc",
+      "description": "Live at the Vault",
+      "category": "entertainment",
+      "amount": -16.05
+    },
+    {
+      "id": "t00449",
+      "date": "2026-07-19",
+      "account_id": "chk",
+      "description": "Wellspring Pharmacy",
+      "category": "healthcare",
+      "amount": -17.2
+    },
+    {
+      "id": "t00416",
+      "date": "2026-07-20",
+      "account_id": "chk",
+      "description": "Transfer to High-Yield Savings",
+      "category": "savings_transfer",
+      "amount": -400.0
+    },
+    {
+      "id": "t00429",
+      "date": "2026-07-20",
+      "account_id": "cc",
+      "description": "Basil & Brick",
+      "category": "dining",
+      "amount": -61.08
+    },
+    {
+      "id": "t00438",
+      "date": "2026-07-20",
+      "account_id": "cc",
+      "description": "Pixel Depot",
+      "category": "shopping",
+      "amount": -71.37
+    },
+    {
+      "id": "t00450",
+      "date": "2026-07-20",
+      "account_id": "chk",
+      "description": "Northside Clinic copay",
+      "category": "healthcare",
+      "amount": -15.26
+    },
+    {
+      "id": "t00444",
+      "date": "2026-07-21",
+      "account_id": "cc",
+      "description": "Live at the Vault",
+      "category": "entertainment",
+      "amount": -7.38
+    },
+    {
+      "id": "t00454",
+      "date": "2026-07-21",
+      "account_id": "cc",
+      "description": "Clip Joint",
+      "category": "personal_care",
+      "amount": -6.76
+    },
+    {
+      "id": "t00417",
+      "date": "2026-07-22",
+      "account_id": "chk",
+      "description": "Rewards Visa payment",
+      "category": "credit_card_payment",
+      "amount": -151.56
+    },
+    {
+      "id": "t00440",
+      "date": "2026-07-22",
+      "account_id": "cc",
+      "description": "GameForge",
+      "category": "entertainment",
+      "amount": -12.1
+    },
+    {
+      "id": "t00433",
+      "date": "2026-07-23",
+      "account_id": "cc",
+      "description": "CityTransit Pass",
+      "category": "transportation",
+      "amount": -24.48
+    },
+    {
+      "id": "t00445",
+      "date": "2026-07-23",
+      "account_id": "cc",
+      "description": "Live at the Vault",
+      "category": "entertainment",
+      "amount": -35.42
+    },
+    {
+      "id": "t00423",
+      "date": "2026-07-24",
+      "account_id": "cc",
+      "description": "FreshCart Market",
+      "category": "groceries",
+      "amount": -31.76
+    },
+    {
+      "id": "t00457",
+      "date": "2026-07-24",
+      "account_id": "cc",
+      "description": "Clip Joint",
+      "category": "personal_care",
+      "amount": -15.41
+    },
+    {
+      "id": "t00452",
+      "date": "2026-07-25",
+      "account_id": "chk",
+      "description": "Wellspring Pharmacy",
+      "category": "healthcare",
+      "amount": -6.83
+    },
+    {
+      "id": "t00447",
+      "date": "2026-07-27",
+      "account_id": "chk",
+      "description": "Northside Clinic copay",
+      "category": "healthcare",
+      "amount": -9.44
+    },
+    {
+      "id": "t00451",
+      "date": "2026-07-27",
+      "account_id": "chk",
+      "description": "Northside Clinic copay",
+      "category": "healthcare",
+      "amount": -27.67
+    },
+    {
+      "id": "t00406",
+      "date": "2026-07-28",
+      "account_id": "sav",
+      "description": "Maplewood HYSA interest",
+      "category": "interest",
+      "amount": 28.26
+    },
+    {
+      "id": "t00419",
+      "date": "2026-07-28",
+      "account_id": "cc",
+      "description": "FreshCart Market",
+      "category": "groceries",
+      "amount": -52.43
+    },
+    {
+      "id": "t00420",
+      "date": "2026-07-28",
+      "account_id": "cc",
+      "description": "Greenleaf Grocers",
+      "category": "groceries",
+      "amount": -107.2
+    },
+    {
+      "id": "t00428",
+      "date": "2026-07-28",
+      "account_id": "cc",
+      "description": "Basil & Brick",
+      "category": "dining",
+      "amount": -32.39
+    },
+    {
+      "id": "t00431",
+      "date": "2026-07-28",
+      "account_id": "cc",
+      "description": "Volt Fuel",
+      "category": "transportation",
+      "amount": -77.67
+    },
+    {
+      "id": "t00437",
+      "date": "2026-07-28",
+      "account_id": "cc",
+      "description": "HomeNest",
+      "category": "shopping",
+      "amount": -68.13
+    },
+    {
+      "id": "t00460",
+      "date": "2026-08-01",
+      "account_id": "chk",
+      "description": "Lumina Robotics payroll",
+      "category": "income",
+      "amount": 3465.0
+    },
+    {
+      "id": "t00463",
+      "date": "2026-08-01",
+      "account_id": "chk",
+      "description": "Parkview Apartments rent",
+      "category": "housing",
+      "amount": -2150.0
+    },
+    {
+      "id": "t00489",
+      "date": "2026-08-02",
+      "account_id": "cc",
+      "description": "CityTransit Pass",
+      "category": "transportation",
+      "amount": -43.28
+    },
+    {
+      "id": "t00464",
+      "date": "2026-08-03",
+      "account_id": "chk",
+      "description": "BrightGrid Electric",
+      "category": "utilities",
+      "amount": -118.3
+    },
+    {
+      "id": "t00501",
+      "date": "2026-08-03",
+      "account_id": "chk",
+      "description": "Wellspring Pharmacy",
+      "category": "healthcare",
+      "amount": -17.79
+    },
+    {
+      "id": "t00484",
+      "date": "2026-08-04",
+      "account_id": "cc",
+      "description": "Noodle Theory",
+      "category": "dining",
+      "amount": -71.35
+    },
+    {
+      "id": "t00497",
+      "date": "2026-08-04",
+      "account_id": "cc",
+      "description": "GameForge",
+      "category": "entertainment",
+      "amount": -21.58
+    },
+    {
+      "id": "t00465",
+      "date": "2026-08-05",
+      "account_id": "chk",
+      "description": "FiberLink Internet",
+      "category": "utilities",
+      "amount": -70.0
+    },
+    {
+      "id": "t00477",
+      "date": "2026-08-05",
+      "account_id": "cc",
+      "description": "FreshCart Market",
+      "category": "groceries",
+      "amount": -102.77
+    },
+    {
+      "id": "t00488",
+      "date": "2026-08-05",
+      "account_id": "cc",
+      "description": "Volt Fuel",
+      "category": "transportation",
+      "amount": -11.13
+    },
+    {
+      "id": "t00466",
+      "date": "2026-08-06",
+      "account_id": "cc",
+      "description": "Pulse Mobile",
+      "category": "utilities",
+      "amount": -55.0
+    },
+    {
+      "id": "t00494",
+      "date": "2026-08-07",
+      "account_id": "cc",
+      "description": "Live at the Vault",
+      "category": "entertainment",
+      "amount": -16.2
+    },
+    {
+      "id": "t00467",
+      "date": "2026-08-08",
+      "account_id": "chk",
+      "description": "Shieldwell Auto & Renters Insurance",
+      "category": "insurance",
+      "amount": -165.0
+    },
+    {
+      "id": "t00468",
+      "date": "2026-08-10",
+      "account_id": "cc",
+      "description": "StreamBox + MusicWave + CloudVault",
+      "category": "subscriptions",
+      "amount": -48.97
+    },
+    {
+      "id": "t00486",
+      "date": "2026-08-10",
+      "account_id": "cc",
+      "description": "ParkRight",
+      "category": "transportation",
+      "amount": -47.14
+    },
+    {
+      "id": "t00505",
+      "date": "2026-08-11",
+      "account_id": "cc",
+      "description": "Clip Joint",
+      "category": "personal_care",
+      "amount": -26.16
+    },
+    {
+      "id": "t00469",
+      "date": "2026-08-12",
+      "account_id": "cc",
+      "description": "IronHouse Gym",
+      "category": "subscriptions",
+      "amount": -59.0
+    },
+    {
+      "id": "t00491",
+      "date": "2026-08-12",
+      "account_id": "cc",
+      "description": "Pixel Depot",
+      "category": "shopping",
+      "amount": -49.2
+    },
+    {
+      "id": "t00498",
+      "date": "2026-08-12",
+      "account_id": "cc",
+      "description": "GameForge",
+      "category": "entertainment",
+      "amount": -9.09
+    },
+    {
+      "id": "t00480",
+      "date": "2026-08-13",
+      "account_id": "cc",
+      "description": "Corner Pantry",
+      "category": "groceries",
+      "amount": -45.67
+    },
+    {
+      "id": "t00507",
+      "date": "2026-08-13",
+      "account_id": "cc",
+      "description": "Skyway Airlines + Harbor Inn",
+      "category": "travel",
+      "amount": -1415.04
+    },
+    {
+      "id": "t00487",
+      "date": "2026-08-14",
+      "account_id": "cc",
+      "description": "Volt Fuel",
+      "category": "transportation",
+      "amount": -17.81
+    },
+    {
+      "id": "t00461",
+      "date": "2026-08-15",
+      "account_id": "chk",
+      "description": "Lumina Robotics payroll",
+      "category": "income",
+      "amount": 3465.0
+    },
+    {
+      "id": "t00470",
+      "date": "2026-08-15",
+      "account_id": "chk",
+      "description": "Student loan payment",
+      "category": "debt_payment",
+      "amount": -240.0
+    },
+    {
+      "id": "t00476",
+      "date": "2026-08-15",
+      "account_id": "cc",
+      "description": "FreshCart Market",
+      "category": "groceries",
+      "amount": -33.63
+    },
+    {
+      "id": "t00495",
+      "date": "2026-08-15",
+      "account_id": "cc",
+      "description": "Starlight Cinemas",
+      "category": "entertainment",
+      "amount": -19.59
+    },
+    {
+      "id": "t00485",
+      "date": "2026-08-16",
+      "account_id": "cc",
+      "description": "Basil & Brick",
+      "category": "dining",
+      "amount": -125.37
+    },
+    {
+      "id": "t00490",
+      "date": "2026-08-16",
+      "account_id": "cc",
+      "description": "Volt Fuel",
+      "category": "transportation",
+      "amount": -46.89
+    },
+    {
+      "id": "t00471",
+      "date": "2026-08-18",
+      "account_id": "chk",
+      "description": "Ridgeway auto loan payment",
+      "category": "debt_payment",
+      "amount": -385.0
+    },
+    {
+      "id": "t00493",
+      "date": "2026-08-18",
+      "account_id": "cc",
+      "description": "HomeNest",
+      "category": "shopping",
+      "amount": -66.6
+    },
+    {
+      "id": "t00482",
+      "date": "2026-08-19",
+      "account_id": "cc",
+      "description": "Taco Orbit",
+      "category": "dining",
+      "amount": -131.1
+    },
+    {
+      "id": "t00503",
+      "date": "2026-08-19",
+      "account_id": "cc",
+      "description": "Clip Joint",
+      "category": "personal_care",
+      "amount": -25.08
+    },
+    {
+      "id": "t00472",
+      "date": "2026-08-20",
+      "account_id": "chk",
+      "description": "Transfer to High-Yield Savings",
+      "category": "savings_transfer",
+      "amount": -400.0
+    },
+    {
+      "id": "t00499",
+      "date": "2026-08-21",
+      "account_id": "cc",
+      "description": "Live at the Vault",
+      "category": "entertainment",
+      "amount": -16.87
+    },
+    {
+      "id": "t00502",
+      "date": "2026-08-21",
+      "account_id": "chk",
+      "description": "Wellspring Pharmacy",
+      "category": "healthcare",
+      "amount": -14.7
+    },
+    {
+      "id": "t00473",
+      "date": "2026-08-22",
+      "account_id": "chk",
+      "description": "Rewards Visa payment",
+      "category": "credit_card_payment",
+      "amount": -151.56
+    },
+    {
+      "id": "t00479",
+      "date": "2026-08-24",
+      "account_id": "cc",
+      "description": "Corner Pantry",
+      "category": "groceries",
+      "amount": -107.69
+    },
+    {
+      "id": "t00481",
+      "date": "2026-08-24",
+      "account_id": "cc",
+      "description": "Morning Ritual Cafe",
+      "category": "dining",
+      "amount": -64.01
+    },
+    {
+      "id": "t00492",
+      "date": "2026-08-24",
+      "account_id": "cc",
+      "description": "Pixel Depot",
+      "category": "shopping",
+      "amount": -83.45
+    },
+    {
+      "id": "t00475",
+      "date": "2026-08-26",
+      "account_id": "cc",
+      "description": "FreshCart Market",
+      "category": "groceries",
+      "amount": -43.59
+    },
+    {
+      "id": "t00506",
+      "date": "2026-08-26",
+      "account_id": "cc",
+      "description": "Clip Joint",
+      "category": "personal_care",
+      "amount": -19.16
+    },
+    {
+      "id": "t00483",
+      "date": "2026-08-27",
+      "account_id": "cc",
+      "description": "Morning Ritual Cafe",
+      "category": "dining",
+      "amount": -102.41
+    },
+    {
+      "id": "t00504",
+      "date": "2026-08-27",
+      "account_id": "cc",
+      "description": "Clip Joint",
+      "category": "personal_care",
+      "amount": -10.29
+    },
+    {
+      "id": "t00462",
+      "date": "2026-08-28",
+      "account_id": "sav",
+      "description": "Maplewood HYSA interest",
+      "category": "interest",
+      "amount": 29.05
+    },
+    {
+      "id": "t00474",
+      "date": "2026-08-28",
+      "account_id": "cc",
+      "description": "Greenleaf Grocers",
+      "category": "groceries",
+      "amount": -64.74
+    },
+    {
+      "id": "t00478",
+      "date": "2026-08-28",
+      "account_id": "cc",
+      "description": "Corner Pantry",
+      "category": "groceries",
+      "amount": -105.55
+    },
+    {
+      "id": "t00496",
+      "date": "2026-08-28",
+      "account_id": "cc",
+      "description": "Live at the Vault",
+      "category": "entertainment",
+      "amount": -15.45
+    },
+    {
+      "id": "t00500",
+      "date": "2026-08-28",
+      "account_id": "chk",
+      "description": "Northside Clinic copay",
+      "category": "healthcare",
+      "amount": -27.3
+    },
+    {
+      "id": "t00508",
+      "date": "2026-09-01",
+      "account_id": "chk",
+      "description": "Lumina Robotics payroll",
+      "category": "income",
+      "amount": 3465.0
+    },
+    {
+      "id": "t00511",
+      "date": "2026-09-01",
+      "account_id": "chk",
+      "description": "Parkview Apartments rent",
+      "category": "housing",
+      "amount": -2150.0
+    },
+    {
+      "id": "t00524",
+      "date": "2026-09-01",
+      "account_id": "cc",
+      "description": "FreshCart Market",
+      "category": "groceries",
+      "amount": -206.65
+    },
+    {
+      "id": "t00559",
+      "date": "2026-09-01",
+      "account_id": "cc",
+      "description": "Clip Joint",
+      "category": "personal_care",
+      "amount": -20.28
+    },
+    {
+      "id": "t00512",
+      "date": "2026-09-03",
+      "account_id": "chk",
+      "description": "BrightGrid Electric",
+      "category": "utilities",
+      "amount": -78.25
+    },
+    {
+      "id": "t00533",
+      "date": "2026-09-03",
+      "account_id": "cc",
+      "description": "CityTransit Pass",
+      "category": "transportation",
+      "amount": -23.15
+    },
+    {
+      "id": "t00535",
+      "date": "2026-09-03",
+      "account_id": "cc",
+      "description": "Volt Fuel",
+      "category": "transportation",
+      "amount": -9.18
+    },
+    {
+      "id": "t00545",
+      "date": "2026-09-03",
+      "account_id": "cc",
+      "description": "Starlight Cinemas",
+      "category": "entertainment",
+      "amount": -23.37
+    },
+    {
+      "id": "t00547",
+      "date": "2026-09-03",
+      "account_id": "cc",
+      "description": "Live at the Vault",
+      "category": "entertainment",
+      "amount": -21.41
+    },
+    {
+      "id": "t00527",
+      "date": "2026-09-04",
+      "account_id": "cc",
+      "description": "Taco Orbit",
+      "category": "dining",
+      "amount": -145.61
+    },
+    {
+      "id": "t00548",
+      "date": "2026-09-04",
+      "account_id": "cc",
+      "description": "GameForge",
+      "category": "entertainment",
+      "amount": -13.15
+    },
+    {
+      "id": "t00513",
+      "date": "2026-09-05",
+      "account_id": "chk",
+      "description": "FiberLink Internet",
+      "category": "utilities",
+      "amount": -70.0
+    },
+    {
+      "id": "t00526",
+      "date": "2026-09-05",
+      "account_id": "cc",
+      "description": "Corner Pantry",
+      "category": "groceries",
+      "amount": -108.17
+    },
+    {
+      "id": "t00554",
+      "date": "2026-09-05",
+      "account_id": "chk",
+      "description": "Northside Clinic copay",
+      "category": "healthcare",
+      "amount": -17.12
+    },
+    {
+      "id": "t00514",
+      "date": "2026-09-06",
+      "account_id": "cc",
+      "description": "Pulse Mobile",
+      "category": "utilities",
+      "amount": -55.0
+    },
+    {
+      "id": "t00515",
+      "date": "2026-09-08",
+      "account_id": "chk",
+      "description": "Shieldwell Auto & Renters Insurance",
+      "category": "insurance",
+      "amount": -165.0
+    },
+    {
+      "id": "t00541",
+      "date": "2026-09-08",
+      "account_id": "cc",
+      "description": "HomeNest",
+      "category": "shopping",
+      "amount": -14.82
+    },
+    {
+      "id": "t00555",
+      "date": "2026-09-08",
+      "account_id": "chk",
+      "description": "Wellspring Pharmacy",
+      "category": "healthcare",
+      "amount": -18.2
+    },
+    {
+      "id": "t00525",
+      "date": "2026-09-09",
+      "account_id": "cc",
+      "description": "FreshCart Market",
+      "category": "groceries",
+      "amount": -64.3
+    },
+    {
+      "id": "t00536",
+      "date": "2026-09-09",
+      "account_id": "cc",
+      "description": "ParkRight",
+      "category": "transportation",
+      "amount": -23.89
+    },
+    {
+      "id": "t00516",
+      "date": "2026-09-10",
+      "account_id": "cc",
+      "description": "StreamBox + MusicWave + CloudVault",
+      "category": "subscriptions",
+      "amount": -48.97
+    },
+    {
+      "id": "t00551",
+      "date": "2026-09-10",
+      "account_id": "chk",
+      "description": "Northside Clinic copay",
+      "category": "healthcare",
+      "amount": -12.15
+    },
+    {
+      "id": "t00542",
+      "date": "2026-09-11",
+      "account_id": "cc",
+      "description": "HomeNest",
+      "category": "shopping",
+      "amount": -44.68
+    },
+    {
+      "id": "t00517",
+      "date": "2026-09-12",
+      "account_id": "cc",
+      "description": "IronHouse Gym",
+      "category": "subscriptions",
+      "amount": -59.0
+    },
+    {
+      "id": "t00552",
+      "date": "2026-09-12",
+      "account_id": "chk",
+      "description": "Wellspring Pharmacy",
+      "category": "healthcare",
+      "amount": -13.88
+    },
+    {
+      "id": "t00556",
+      "date": "2026-09-12",
+      "account_id": "chk",
+      "description": "Northside Clinic copay",
+      "category": "healthcare",
+      "amount": -9.94
+    },
+    {
+      "id": "t00543",
+      "date": "2026-09-13",
+      "account_id": "cc",
+      "description": "HomeNest",
+      "category": "shopping",
+      "amount": -52.16
+    },
+    {
+      "id": "t00540",
+      "date": "2026-09-14",
+      "account_id": "cc",
+      "description": "HomeNest",
+      "category": "shopping",
+      "amount": -39.9
+    },
+    {
+      "id": "t00509",
+      "date": "2026-09-15",
+      "account_id": "chk",
+      "description": "Lumina Robotics payroll",
+      "category": "income",
+      "amount": 3465.0
+    },
+    {
+      "id": "t00518",
+      "date": "2026-09-15",
+      "account_id": "chk",
+      "description": "Student loan payment",
+      "category": "debt_payment",
+      "amount": -240.0
+    },
+    {
+      "id": "t00532",
+      "date": "2026-09-15",
+      "account_id": "cc",
+      "description": "Volt Fuel",
+      "category": "transportation",
+      "amount": -25.38
+    },
+    {
+      "id": "t00531",
+      "date": "2026-09-16",
+      "account_id": "cc",
+      "description": "ParkRight",
+      "category": "transportation",
+      "amount": -37.54
+    },
+    {
+      "id": "t00528",
+      "date": "2026-09-17",
+      "account_id": "cc",
+      "description": "Noodle Theory",
+      "category": "dining",
+      "amount": -210.59
+    },
+    {
+      "id": "t00519",
+      "date": "2026-09-18",
+      "account_id": "chk",
+      "description": "Ridgeway auto loan payment",
+      "category": "debt_payment",
+      "amount": -385.0
+    },
+    {
+      "id": "t00523",
+      "date": "2026-09-19",
+      "account_id": "cc",
+      "description": "Greenleaf Grocers",
+      "category": "groceries",
+      "amount": -60.06
+    },
+    {
+      "id": "t00553",
+      "date": "2026-09-19",
+      "account_id": "chk",
+      "description": "Wellspring Pharmacy",
+      "category": "healthcare",
+      "amount": -9.74
+    },
+    {
+      "id": "t00520",
+      "date": "2026-09-20",
+      "account_id": "chk",
+      "description": "Transfer to High-Yield Savings",
+      "category": "savings_transfer",
+      "amount": -400.0
+    },
+    {
+      "id": "t00529",
+      "date": "2026-09-20",
+      "account_id": "cc",
+      "description": "Basil & Brick",
+      "category": "dining",
+      "amount": -153.57
+    },
+    {
+      "id": "t00534",
+      "date": "2026-09-20",
+      "account_id": "cc",
+      "description": "Volt Fuel",
+      "category": "transportation",
+      "amount": -40.95
+    },
+    {
+      "id": "t00558",
+      "date": "2026-09-20",
+      "account_id": "cc",
+      "description": "Glow Studio",
+      "category": "personal_care",
+      "amount": -15.59
+    },
+    {
+      "id": "t00537",
+      "date": "2026-09-21",
+      "account_id": "cc",
+      "description": "ParkRight",
+      "category": "transportation",
+      "amount": -21.17
+    },
+    {
+      "id": "t00521",
+      "date": "2026-09-22",
+      "account_id": "chk",
+      "description": "Rewards Visa payment",
+      "category": "credit_card_payment",
+      "amount": -151.56
+    },
+    {
+      "id": "t00530",
+      "date": "2026-09-22",
+      "account_id": "cc",
+      "description": "Volt Fuel",
+      "category": "transportation",
+      "amount": -34.59
+    },
+    {
+      "id": "t00539",
+      "date": "2026-09-24",
+      "account_id": "cc",
+      "description": "Arcadia Outfitters",
+      "category": "shopping",
+      "amount": -32.39
+    },
+    {
+      "id": "t00544",
+      "date": "2026-09-24",
+      "account_id": "cc",
+      "description": "Arcadia Outfitters",
+      "category": "shopping",
+      "amount": -42.16
+    },
+    {
+      "id": "t00549",
+      "date": "2026-09-24",
+      "account_id": "cc",
+      "description": "Live at the Vault",
+      "category": "entertainment",
+      "amount": -41.87
+    },
+    {
+      "id": "t00550",
+      "date": "2026-09-24",
+      "account_id": "chk",
+      "description": "Wellspring Pharmacy",
+      "category": "healthcare",
+      "amount": -18.45
+    },
+    {
+      "id": "t00538",
+      "date": "2026-09-25",
+      "account_id": "cc",
+      "description": "Pixel Depot",
+      "category": "shopping",
+      "amount": -36.19
+    },
+    {
+      "id": "t00522",
+      "date": "2026-09-26",
+      "account_id": "cc",
+      "description": "FreshCart Market",
+      "category": "groceries",
+      "amount": -193.49
+    },
+    {
+      "id": "t00546",
+      "date": "2026-09-27",
+      "account_id": "cc",
+      "description": "Starlight Cinemas",
+      "category": "entertainment",
+      "amount": -32.25
+    },
+    {
+      "id": "t00510",
+      "date": "2026-09-28",
+      "account_id": "sav",
+      "description": "Maplewood HYSA interest",
+      "category": "interest",
+      "amount": 28.87
+    },
+    {
+      "id": "t00557",
+      "date": "2026-09-28",
+      "account_id": "cc",
+      "description": "Clip Joint",
+      "category": "personal_care",
+      "amount": -19.38
+    },
+    {
+      "id": "t00560",
+      "date": "2026-10-01",
+      "account_id": "chk",
+      "description": "Lumina Robotics payroll",
+      "category": "income",
+      "amount": 3465.0
+    },
+    {
+      "id": "t00563",
+      "date": "2026-10-01",
+      "account_id": "chk",
+      "description": "Parkview Apartments rent",
+      "category": "housing",
+      "amount": -2150.0
+    },
+    {
+      "id": "t00595",
+      "date": "2026-10-01",
+      "account_id": "cc",
+      "description": "HomeNest",
+      "category": "shopping",
+      "amount": -55.31
+    },
+    {
+      "id": "t00578",
+      "date": "2026-10-02",
+      "account_id": "cc",
+      "description": "Noodle Theory",
+      "category": "dining",
+      "amount": -67.81
+    },
+    {
+      "id": "t00585",
+      "date": "2026-10-02",
+      "account_id": "cc",
+      "description": "Volt Fuel",
+      "category": "transportation",
+      "amount": -29.93
+    },
+    {
+      "id": "t00594",
+      "date": "2026-10-02",
+      "account_id": "cc",
+      "description": "HomeNest",
+      "category": "shopping",
+      "amount": -71.38
+    },
+    {
+      "id": "t00614",
+      "date": "2026-10-02",
+      "account_id": "cc",
+      "description": "Clip Joint",
+      "category": "personal_care",
+      "amount": -14.72
+    },
+    {
+      "id": "t00564",
+      "date": "2026-10-03",
+      "account_id": "chk",
+      "description": "BrightGrid Electric",
+      "category": "utilities",
+      "amount": -94.06
+    },
+    {
+      "id": "t00575",
+      "date": "2026-10-03",
+      "account_id": "cc",
+      "description": "Corner Pantry",
+      "category": "groceries",
+      "amount": -181.14
+    },
+    {
+      "id": "t00592",
+      "date": "2026-10-03",
+      "account_id": "cc",
+      "description": "HomeNest",
+      "category": "shopping",
+      "amount": -29.68
+    },
+    {
+      "id": "t00596",
+      "date": "2026-10-03",
+      "account_id": "cc",
+      "description": "HomeNest",
+      "category": "shopping",
+      "amount": -81.62
+    },
+    {
+      "id": "t00616",
+      "date": "2026-10-03",
+      "account_id": "cc",
+      "description": "Clip Joint",
+      "category": "personal_care",
+      "amount": -14.02
+    },
+    {
+      "id": "t00590",
+      "date": "2026-10-04",
+      "account_id": "cc",
+      "description": "Volt Fuel",
+      "category": "transportation",
+      "amount": -11.66
+    },
+    {
+      "id": "t00565",
+      "date": "2026-10-05",
+      "account_id": "chk",
+      "description": "FiberLink Internet",
+      "category": "utilities",
+      "amount": -70.0
+    },
+    {
+      "id": "t00606",
+      "date": "2026-10-05",
+      "account_id": "chk",
+      "description": "Northside Clinic copay",
+      "category": "healthcare",
+      "amount": -7.09
+    },
+    {
+      "id": "t00566",
+      "date": "2026-10-06",
+      "account_id": "cc",
+      "description": "Pulse Mobile",
+      "category": "utilities",
+      "amount": -55.0
+    },
+    {
+      "id": "t00579",
+      "date": "2026-10-06",
+      "account_id": "cc",
+      "description": "Basil & Brick",
+      "category": "dining",
+      "amount": -71.46
+    },
+    {
+      "id": "t00610",
+      "date": "2026-10-06",
+      "account_id": "chk",
+      "description": "Northside Clinic copay",
+      "category": "healthcare",
+      "amount": -5.48
+    },
+    {
+      "id": "t00586",
+      "date": "2026-10-07",
+      "account_id": "cc",
+      "description": "CityTransit Pass",
+      "category": "transportation",
+      "amount": -22.96
+    },
+    {
+      "id": "t00587",
+      "date": "2026-10-07",
+      "account_id": "cc",
+      "description": "Volt Fuel",
+      "category": "transportation",
+      "amount": -41.75
+    },
+    {
+      "id": "t00607",
+      "date": "2026-10-07",
+      "account_id": "chk",
+      "description": "Wellspring Pharmacy",
+      "category": "healthcare",
+      "amount": -3.13
+    },
+    {
+      "id": "t00567",
+      "date": "2026-10-08",
+      "account_id": "chk",
+      "description": "Shieldwell Auto & Renters Insurance",
+      "category": "insurance",
+      "amount": -165.0
+    },
+    {
+      "id": "t00599",
+      "date": "2026-10-08",
+      "account_id": "cc",
+      "description": "Live at the Vault",
+      "category": "entertainment",
+      "amount": -10.32
+    },
+    {
+      "id": "t00604",
+      "date": "2026-10-08",
+      "account_id": "cc",
+      "description": "Live at the Vault",
+      "category": "entertainment",
+      "amount": -15.17
+    },
+    {
+      "id": "t00605",
+      "date": "2026-10-08",
+      "account_id": "chk",
+      "description": "Wellspring Pharmacy",
+      "category": "healthcare",
+      "amount": -3.67
+    },
+    {
+      "id": "t00581",
+      "date": "2026-10-09",
+      "account_id": "cc",
+      "description": "Taco Orbit",
+      "category": "dining",
+      "amount": -122.45
+    },
+    {
+      "id": "t00568",
+      "date": "2026-10-10",
+      "account_id": "cc",
+      "description": "StreamBox + MusicWave + CloudVault",
+      "category": "subscriptions",
+      "amount": -48.97
+    },
+    {
+      "id": "t00589",
+      "date": "2026-10-10",
+      "account_id": "cc",
+      "description": "CityTransit Pass",
+      "category": "transportation",
+      "amount": -41.21
+    },
+    {
+      "id": "t00569",
+      "date": "2026-10-12",
+      "account_id": "cc",
+      "description": "IronHouse Gym",
+      "category": "subscriptions",
+      "amount": -59.0
+    },
+    {
+      "id": "t00597",
+      "date": "2026-10-12",
+      "account_id": "cc",
+      "description": "Starlight Cinemas",
+      "category": "entertainment",
+      "amount": -14.32
+    },
+    {
+      "id": "t00615",
+      "date": "2026-10-12",
+      "account_id": "cc",
+      "description": "Glow Studio",
+      "category": "personal_care",
+      "amount": -17.65
+    },
+    {
+      "id": "t00577",
+      "date": "2026-10-13",
+      "account_id": "cc",
+      "description": "Greenleaf Grocers",
+      "category": "groceries",
+      "amount": -80.81
+    },
+    {
+      "id": "t00584",
+      "date": "2026-10-13",
+      "account_id": "cc",
+      "description": "ParkRight",
+      "category": "transportation",
+      "amount": -14.91
+    },
+    {
+      "id": "t00602",
+      "date": "2026-10-13",
+      "account_id": "cc",
+      "description": "Live at the Vault",
+      "category": "entertainment",
+      "amount": -19.57
+    },
+    {
+      "id": "t00598",
+      "date": "2026-10-14",
+      "account_id": "cc",
+      "description": "Starlight Cinemas",
+      "category": "entertainment",
+      "amount": -8.35
+    },
+    {
+      "id": "t00561",
+      "date": "2026-10-15",
+      "account_id": "chk",
+      "description": "Lumina Robotics payroll",
+      "category": "income",
+      "amount": 3465.0
+    },
+    {
+      "id": "t00570",
+      "date": "2026-10-15",
+      "account_id": "chk",
+      "description": "Student loan payment",
+      "category": "debt_payment",
+      "amount": -240.0
+    },
+    {
+      "id": "t00611",
+      "date": "2026-10-15",
+      "account_id": "chk",
+      "description": "Northside Clinic copay",
+      "category": "healthcare",
+      "amount": -9.25
+    },
+    {
+      "id": "t00618",
+      "date": "2026-10-15",
+      "account_id": "cc",
+      "description": "Clip Joint",
+      "category": "personal_care",
+      "amount": -4.86
+    },
+    {
+      "id": "t00619",
+      "date": "2026-10-15",
+      "account_id": "cc",
+      "description": "Clip Joint",
+      "category": "personal_care",
+      "amount": -11.72
+    },
+    {
+      "id": "t00583",
+      "date": "2026-10-16",
+      "account_id": "cc",
+      "description": "Taco Orbit",
+      "category": "dining",
+      "amount": -35.72
+    },
+    {
+      "id": "t00576",
+      "date": "2026-10-17",
+      "account_id": "cc",
+      "description": "FreshCart Market",
+      "category": "groceries",
+      "amount": -142.01
+    },
+    {
+      "id": "t00601",
+      "date": "2026-10-17",
+      "account_id": "cc",
+      "description": "Starlight Cinemas",
+      "category": "entertainment",
+      "amount": -6.34
+    },
+    {
+      "id": "t00571",
+      "date": "2026-10-18",
+      "account_id": "chk",
+      "description": "Ridgeway auto loan payment",
+      "category": "debt_payment",
+      "amount": -385.0
+    },
+    {
+      "id": "t00600",
+      "date": "2026-10-19",
+      "account_id": "cc",
+      "description": "Live at the Vault",
+      "category": "entertainment",
+      "amount": -19.88
+    },
+    {
+      "id": "t00572",
+      "date": "2026-10-20",
+      "account_id": "chk",
+      "description": "Transfer to High-Yield Savings",
+      "category": "savings_transfer",
+      "amount": -400.0
+    },
+    {
+      "id": "t00608",
+      "date": "2026-10-20",
+      "account_id": "chk",
+      "description": "Wellspring Pharmacy",
+      "category": "healthcare",
+      "amount": -7.09
+    },
+    {
+      "id": "t00617",
+      "date": "2026-10-20",
+      "account_id": "cc",
+      "description": "Glow Studio",
+      "category": "personal_care",
+      "amount": -9.78
+    },
+    {
+      "id": "t00574",
+      "date": "2026-10-21",
+      "account_id": "cc",
+      "description": "FreshCart Market",
+      "category": "groceries",
+      "amount": -252.89
+    },
+    {
+      "id": "t00573",
+      "date": "2026-10-22",
+      "account_id": "chk",
+      "description": "Rewards Visa payment",
+      "category": "credit_card_payment",
+      "amount": -151.56
+    },
+    {
+      "id": "t00580",
+      "date": "2026-10-22",
+      "account_id": "cc",
+      "description": "Basil & Brick",
+      "category": "dining",
+      "amount": -115.53
+    },
+    {
+      "id": "t00582",
+      "date": "2026-10-22",
+      "account_id": "cc",
+      "description": "Taco Orbit",
+      "category": "dining",
+      "amount": -96.22
+    },
+    {
+      "id": "t00612",
+      "date": "2026-10-22",
+      "account_id": "chk",
+      "description": "Northside Clinic copay",
+      "category": "healthcare",
+      "amount": -10.17
+    },
+    {
+      "id": "t00603",
+      "date": "2026-10-24",
+      "account_id": "cc",
+      "description": "Live at the Vault",
+      "category": "entertainment",
+      "amount": -11.25
+    },
+    {
+      "id": "t00588",
+      "date": "2026-10-25",
+      "account_id": "cc",
+      "description": "CityTransit Pass",
+      "category": "transportation",
+      "amount": -32.63
+    },
+    {
+      "id": "t00609",
+      "date": "2026-10-25",
+      "account_id": "chk",
+      "description": "Wellspring Pharmacy",
+      "category": "healthcare",
+      "amount": -11.04
+    },
+    {
+      "id": "t00591",
+      "date": "2026-10-26",
+      "account_id": "cc",
+      "description": "HomeNest",
+      "category": "shopping",
+      "amount": -74.8
+    },
+    {
+      "id": "t00562",
+      "date": "2026-10-28",
+      "account_id": "sav",
+      "description": "Maplewood HYSA interest",
+      "category": "interest",
+      "amount": 29.64
+    },
+    {
+      "id": "t00593",
+      "date": "2026-10-28",
+      "account_id": "cc",
+      "description": "Pixel Depot",
+      "category": "shopping",
+      "amount": -45.83
+    },
+    {
+      "id": "t00613",
+      "date": "2026-10-28",
+      "account_id": "chk",
+      "description": "Northside Clinic copay",
+      "category": "healthcare",
+      "amount": -10.13
+    },
+    {
+      "id": "t00620",
+      "date": "2026-11-01",
+      "account_id": "chk",
+      "description": "Lumina Robotics payroll",
+      "category": "income",
+      "amount": 3465.0
+    },
+    {
+      "id": "t00622",
+      "date": "2026-11-01",
+      "account_id": "chk",
+      "description": "Parkview Apartments rent",
+      "category": "housing",
+      "amount": -2150.0
+    },
+    {
+      "id": "t00664",
+      "date": "2026-11-02",
+      "account_id": "chk",
+      "description": "Northside Clinic copay",
+      "category": "healthcare",
+      "amount": -9.05
+    },
+    {
+      "id": "t00623",
+      "date": "2026-11-03",
+      "account_id": "chk",
+      "description": "BrightGrid Electric",
+      "category": "utilities",
+      "amount": -86.89
+    },
+    {
+      "id": "t00638",
+      "date": "2026-11-03",
+      "account_id": "cc",
+      "description": "Morning Ritual Cafe",
+      "category": "dining",
+      "amount": -51.16
+    },
+    {
+      "id": "t00644",
+      "date": "2026-11-03",
+      "account_id": "cc",
+      "description": "CityTransit Pass",
+      "category": "transportation",
+      "amount": -32.42
+    },
+    {
+      "id": "t00651",
+      "date": "2026-11-03",
+      "account_id": "cc",
+      "description": "HomeNest",
+      "category": "shopping",
+      "amount": -82.3
+    },
+    {
+      "id": "t00671",
+      "date": "2026-11-03",
+      "account_id": "cc",
+      "description": "Glow Studio",
+      "category": "personal_care",
+      "amount": -11.05
+    },
+    {
+      "id": "t00639",
+      "date": "2026-11-04",
+      "account_id": "cc",
+      "description": "Taco Orbit",
+      "category": "dining",
+      "amount": -101.42
+    },
+    {
+      "id": "t00624",
+      "date": "2026-11-05",
+      "account_id": "chk",
+      "description": "FiberLink Internet",
+      "category": "utilities",
+      "amount": -70.0
+    },
+    {
+      "id": "t00650",
+      "date": "2026-11-05",
+      "account_id": "cc",
+      "description": "Arcadia Outfitters",
+      "category": "shopping",
+      "amount": -101.11
+    },
+    {
+      "id": "t00675",
+      "date": "2026-11-05",
+      "account_id": "cc",
+      "description": "Clip Joint",
+      "category": "personal_care",
+      "amount": -12.12
+    },
+    {
+      "id": "t00625",
+      "date": "2026-11-06",
+      "account_id": "cc",
+      "description": "Pulse Mobile",
+      "category": "utilities",
+      "amount": -55.0
+    },
+    {
+      "id": "t00635",
+      "date": "2026-11-06",
+      "account_id": "cc",
+      "description": "FreshCart Market",
+      "category": "groceries",
+      "amount": -166.13
+    },
+    {
+      "id": "t00654",
+      "date": "2026-11-06",
+      "account_id": "cc",
+      "description": "GameForge",
+      "category": "entertainment",
+      "amount": -8.98
+    },
+    {
+      "id": "t00649",
+      "date": "2026-11-07",
+      "account_id": "cc",
+      "description": "Arcadia Outfitters",
+      "category": "shopping",
+      "amount": -34.09
+    },
+    {
+      "id": "t00626",
+      "date": "2026-11-08",
+      "account_id": "chk",
+      "description": "Shieldwell Auto & Renters Insurance",
+      "category": "insurance",
+      "amount": -165.0
+    },
+    {
+      "id": "t00636",
+      "date": "2026-11-08",
+      "account_id": "cc",
+      "description": "Corner Pantry",
+      "category": "groceries",
+      "amount": -170.47
+    },
+    {
+      "id": "t00658",
+      "date": "2026-11-08",
+      "account_id": "cc",
+      "description": "Live at the Vault",
+      "category": "entertainment",
+      "amount": -6.06
+    },
+    {
+      "id": "t00670",
+      "date": "2026-11-08",
+      "account_id": "cc",
+      "description": "Glow Studio",
+      "category": "personal_care",
+      "amount": -7.65
+    },
+    {
+      "id": "t00672",
+      "date": "2026-11-08",
+      "account_id": "cc",
+      "description": "Clip Joint",
+      "category": "personal_care",
+      "amount": -3.13
+    },
+    {
+      "id": "t00627",
+      "date": "2026-11-10",
+      "account_id": "cc",
+      "description": "StreamBox + MusicWave + CloudVault",
+      "category": "subscriptions",
+      "amount": -48.97
+    },
+    {
+      "id": "t00640",
+      "date": "2026-11-10",
+      "account_id": "cc",
+      "description": "Morning Ritual Cafe",
+      "category": "dining",
+      "amount": -53.29
+    },
+    {
+      "id": "t00667",
+      "date": "2026-11-10",
+      "account_id": "chk",
+      "description": "Wellspring Pharmacy",
+      "category": "healthcare",
+      "amount": -8.26
+    },
+    {
+      "id": "t00642",
+      "date": "2026-11-11",
+      "account_id": "cc",
+      "description": "Basil & Brick",
+      "category": "dining",
+      "amount": -79.74
+    },
+    {
+      "id": "t00673",
+      "date": "2026-11-11",
+      "account_id": "cc",
+      "description": "Clip Joint",
+      "category": "personal_care",
+      "amount": -11.9
+    },
+    {
+      "id": "t00628",
+      "date": "2026-11-12",
+      "account_id": "cc",
+      "description": "IronHouse Gym",
+      "category": "subscriptions",
+      "amount": -59.0
+    },
+    {
+      "id": "t00669",
+      "date": "2026-11-13",
+      "account_id": "cc",
+      "description": "Glow Studio",
+      "category": "personal_care",
+      "amount": -6.96
+    },
+    {
+      "id": "t00656",
+      "date": "2026-11-14",
+      "account_id": "cc",
+      "description": "Live at the Vault",
+      "category": "entertainment",
+      "amount": -5.54
+    },
+    {
+      "id": "t00662",
+      "date": "2026-11-14",
+      "account_id": "chk",
+      "description": "Wellspring Pharmacy",
+      "category": "healthcare",
+      "amount": -11.57
+    },
+    {
+      "id": "t00668",
+      "date": "2026-11-14",
+      "account_id": "cc",
+      "description": "Clip Joint",
+      "category": "personal_care",
+      "amount": -3.86
+    },
+    {
+      "id": "t00621",
+      "date": "2026-11-15",
+      "account_id": "chk",
+      "description": "Lumina Robotics payroll",
+      "category": "income",
+      "amount": 3465.0
+    },
+    {
+      "id": "t00629",
+      "date": "2026-11-15",
+      "account_id": "chk",
+      "description": "Student loan payment",
+      "category": "debt_payment",
+      "amount": -240.0
+    },
+    {
+      "id": "t00655",
+      "date": "2026-11-15",
+      "account_id": "cc",
+      "description": "Starlight Cinemas",
+      "category": "entertainment",
+      "amount": -16.17
+    },
+    {
+      "id": "t00634",
+      "date": "2026-11-17",
+      "account_id": "cc",
+      "description": "Corner Pantry",
+      "category": "groceries",
+      "amount": -106.9
+    },
+    {
+      "id": "t00652",
+      "date": "2026-11-17",
+      "account_id": "cc",
+      "description": "Pixel Depot",
+      "category": "shopping",
+      "amount": -59.11
+    },
+    {
+      "id": "t00653",
+      "date": "2026-11-17",
+      "account_id": "cc",
+      "description": "Arcadia Outfitters",
+      "category": "shopping",
+      "amount": -62.93
+    },
+    {
+      "id": "t00630",
+      "date": "2026-11-18",
+      "account_id": "chk",
+      "description": "Ridgeway auto loan payment",
+      "category": "debt_payment",
+      "amount": -385.0
+    },
+    {
+      "id": "t00645",
+      "date": "2026-11-18",
+      "account_id": "cc",
+      "description": "CityTransit Pass",
+      "category": "transportation",
+      "amount": -54.4
+    },
+    {
+      "id": "t00665",
+      "date": "2026-11-18",
+      "account_id": "chk",
+      "description": "Wellspring Pharmacy",
+      "category": "healthcare",
+      "amount": -11.39
+    },
+    {
+      "id": "t00643",
+      "date": "2026-11-19",
+      "account_id": "cc",
+      "description": "Noodle Theory",
+      "category": "dining",
+      "amount": -22.9
+    },
+    {
+      "id": "t00631",
+      "date": "2026-11-20",
+      "account_id": "chk",
+      "description": "Transfer to High-Yield Savings",
+      "category": "savings_transfer",
+      "amount": -400.0
+    },
+    {
+      "id": "t00659",
+      "date": "2026-11-20",
+      "account_id": "cc",
+      "description": "Live at the Vault",
+      "category": "entertainment",
+      "amount": -17.25
+    },
+    {
+      "id": "t00637",
+      "date": "2026-11-21",
+      "account_id": "cc",
+      "description": "Morning Ritual Cafe",
+      "category": "dining",
+      "amount": -73.47
+    },
+    {
+      "id": "t00646",
+      "date": "2026-11-21",
+      "account_id": "cc",
+      "description": "CityTransit Pass",
+      "category": "transportation",
+      "amount": -54.78
+    },
+    {
+      "id": "t00632",
+      "date": "2026-11-22",
+      "account_id": "chk",
+      "description": "Rewards Visa payment",
+      "category": "credit_card_payment",
+      "amount": -151.56
+    },
+    {
+      "id": "t00647",
+      "date": "2026-11-22",
+      "account_id": "cc",
+      "description": "ParkRight",
+      "category": "transportation",
+      "amount": -57.75
+    },
+    {
+      "id": "t00657",
+      "date": "2026-11-22",
+      "account_id": "cc",
+      "description": "GameForge",
+      "category": "entertainment",
+      "amount": -9.65
+    },
+    {
+      "id": "t00633",
+      "date": "2026-11-23",
+      "account_id": "cc",
+      "description": "FreshCart Market",
+      "category": "groceries",
+      "amount": -190.25
+    },
+    {
+      "id": "t00666",
+      "date": "2026-11-23",
+      "account_id": "chk",
+      "description": "Wellspring Pharmacy",
+      "category": "healthcare",
+      "amount": -11.49
+    },
+    {
+      "id": "t00641",
+      "date": "2026-11-24",
+      "account_id": "cc",
+      "description": "Noodle Theory",
+      "category": "dining",
+      "amount": -88.41
+    },
+    {
+      "id": "t00648",
+      "date": "2026-11-25",
+      "account_id": "cc",
+      "description": "HomeNest",
+      "category": "shopping",
+      "amount": -129.22
+    },
+    {
+      "id": "t00660",
+      "date": "2026-11-25",
+      "account_id": "cc",
+      "description": "GameForge",
+      "category": "entertainment",
+      "amount": -16.25
+    },
+    {
+      "id": "t00661",
+      "date": "2026-11-26",
+      "account_id": "cc",
+      "description": "Live at the Vault",
+      "category": "entertainment",
+      "amount": -16.88
+    },
+    {
+      "id": "t00663",
+      "date": "2026-11-26",
+      "account_id": "chk",
+      "description": "Wellspring Pharmacy",
+      "category": "healthcare",
+      "amount": -4.63
+    },
+    {
+      "id": "t00674",
+      "date": "2026-11-26",
+      "account_id": "cc",
+      "description": "Clip Joint",
+      "category": "personal_care",
+      "amount": -11.63
+    }
+  ],
+  "budgets": {
+    "housing": 2150.0,
+    "utilities": 230.0,
+    "groceries": 600.0,
+    "dining": 350.0,
+    "transportation": 250.0,
+    "shopping": 300.0,
+    "entertainment": 150.0,
+    "subscriptions": 100.0,
+    "insurance": 165.0,
+    "healthcare": 100.0,
+    "personal_care": 75.0,
+    "travel": 200.0
+  },
+  "goals": [
+    {
+      "id": "efund",
+      "name": "Emergency fund (6 months of expenses)",
+      "target_amount": 30000.0,
+      "target_date": "2027-12-31",
+      "current_amount": 0.0,
+      "monthly_contribution": 400.0,
+      "priority": 1,
+      "linked_account_ids": [
+        "sav"
+      ]
+    },
+    {
+      "id": "house",
+      "name": "House down payment",
+      "target_amount": 70000.0,
+      "target_date": "2030-06-30",
+      "current_amount": 0.0,
+      "monthly_contribution": 600.0,
+      "priority": 2,
+      "linked_account_ids": []
+    },
+    {
+      "id": "retire",
+      "name": "Retire at 60",
+      "target_amount": 2000000.0,
+      "target_date": "2052-05-14",
+      "current_amount": 0.0,
+      "monthly_contribution": 1475.0,
+      "priority": 1,
+      "linked_account_ids": [
+        "401k",
+        "roth"
+      ]
+    }
+  ]
+}
